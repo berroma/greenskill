@@ -1,0 +1,317 @@
+[
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/Abstract/AvistazTracker.cs:276:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "chaîne recréée à chaque ligne, au plus 2 concaténations, aucune croissance entre tours"
+ },
+ {
+  "key": "ppy/osu/osu.Game/IO/Serialization/Converters/TypedListConverter.cs:91:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "variable locale au tour, une seule concaténation, ne grandit pas entre tours"
+ },
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/PassThePopcorn.cs:259:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "nouvel objet par torrent; au plus 9 ajouts fixes, ne grandit pas entre tours"
+ },
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/PassThePopcorn.cs:265:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "nouvel objet par torrent; au plus 9 ajouts fixes, ne grandit pas entre tours"
+ },
+ {
+  "key": "grandnode/grandnode2/src/Business/Grand.Business.Checkout/Commands/Handlers/Orders/PlaceOrderCommandHandler.cs:321:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "chaîne grandit sur toute la liste d'erreurs, non bornée; string.Join suffirait"
+ },
+ {
+  "key": "PowerShell/PowerShell/src/Microsoft.WSMan.Management/WsManHelper.cs:402:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "chaîne XML grandit à chaque entrée de la hashtable fournie, taille non bornée"
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/Datastore/Migration/029_add_formats_to_naming_config.cs:70:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "réinitialisée à chaque tour, une concaténation; migration exécutée une seule fois"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/ExportImport/ExportManager.cs:303:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "chaîne grandit sur les catégories du produit, appelée pour chaque produit exporté"
+ },
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/PassThePopcorn.cs:289:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "nouvel objet par torrent; au plus 9 ajouts fixes, ne grandit pas entre tours"
+ },
+ {
+  "key": "PowerShell/PowerShell/src/System.Management.Automation/engine/InitialSessionState.cs:3024:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "variable locale au tour, une seule concaténation, ne grandit pas entre tours"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Main/Controller.cs:1764:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "variable locale au tour, une seule concaténation, ne grandit pas entre tours"
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.BlobStoring.Google/Volo/Abp/BlobStoring/Google/GoogleBlobNamingNormalizer.cs:68:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "boucle de 3 tours au plus (nom de moins de 3 caractères)"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Orders/OrderProcessingService.cs:2134:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "chaîne grandit sur toute la liste d'erreurs, non bornée; string.Join suffirait"
+ },
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/GazelleGamesAPI.cs:375:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "titre recréé à chaque torrent, au plus 3 concaténations, pas de croissance"
+ },
+ {
+  "key": "grandnode/grandnode2/src/Web/Grand.Web.Admin/Controllers/MessageTemplateController.cs:70:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "ListOfStores grandit sur toutes les boutiques, pour chaque modèle; string.Join suffirait"
+ },
+ {
+  "key": "duplicati/duplicati/proprietary/Office365/APIHelper.cs:1171:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "boucle de retry autour d'une seule requête logique (MAX_RETRIES)"
+ },
+ {
+  "key": "Squidex/squidex/tools/TestSuite/TestSuite.Shared/ClientExtensions.cs:102:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "code de test: attente active (polling) jusqu'au résultat attendu"
+ },
+ {
+  "key": "PowerShell/PowerShell/src/System.Management.Automation/help/UpdatableHelpSystem.cs:423:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "suivi de redirections, 10 tours max, une seule ressource logique"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Backend/OneDrive/MicrosoftGraphBackend.cs:526:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "upload fragmenté imposé par l'API (session), comme une pagination; retry inclus"
+ },
+ {
+  "key": "restsharp/RestSharp/src/RestSharp/RestClient.Async.cs:182:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "suivi de redirections autour d'une seule requête logique"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore/Net/Http/DownloadManager.cs:82:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "suivi de redirections borné par MaxRedirects, une seule requête logique"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore/Net/Mail/MailKitSmtpClient.cs:92:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "SMTP (MailKit), pas HTTP; messages envoyés sur une connexion déjà ouverte"
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore.Modules/OrchardCore.Media/Recipes/MediaStep.cs:77:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "un fichier distinct par URL, rien à grouper; travail nécessaire, incertain"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Platform/Messaging/Services/QueuedEmailService.cs:196:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "SMTP (MailKit), pas HTTP; connexion réutilisée, aucun envoi groupé possible"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Platform/DataExchange/Export/Deployment/HttpFilePublisher.cs:66:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "mode POST simple: un fichier par requête, multipart existe à côté; incertain"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Backend/Backblaze/B2AuthHelper.cs:123:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "boucle de retry (5 max) autour d'un seul appel d'authentification"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Platform/Web/DefaultWebHelper.cs:103:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "repli sur 5 URL fixes, sortie au premier succès"
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore.Modules/OrchardCore.DataPipelines/Steps/Destinations/SendToWebApiStep.cs:229:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "une requête par fichier par conception, API cible arbitraire, rien à grouper; incertain"
+ },
+ {
+  "key": "duplicati/duplicati/proprietary/Office365/APIHelper.cs:1167:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "boucle de retry autour d'une seule requête logique (MAX_RETRIES)"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Domain.Apps.Entities/Apps/Templates/TemplatesClient.cs:31:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "dépôts de modèles configurés (typiquement un), un README distinct par dépôt"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/AdminConsole/Repositories/OrganizationRepository.cs:287:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: suppressions séquentielles, une par table, dans DeleteInternalAsync"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/Pam/Repositories/PamAccessConnectorRepository.cs:168:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: une seule suppression dans DeleteAssignmentAsync"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/Pam/Repositories/PamAccessConnectorRepository.cs:138:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: suppression ensembliste unique dans DeleteAsync"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/EFContentRepository.cs:132:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: un seul ExecuteUpdate dans ResetScheduledAsync"
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/Datastore/Migration/051_download_client_import.cs:80:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "migration exécutée une fois, quelques clients de téléchargement, JSON recalculé par ligne"
+ },
+ {
+  "key": "jellyfin/jellyfin/Jellyfin.Server.Implementations/Security/AuthenticationManager.cs:75:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: une seule suppression dans DeleteApiKey"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Common/Services/DeliveryTimeService.cs:106:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "SaveChanges par page de 1000; un ExecuteUpdate unique possible; incertain (hooks)"
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Database/Repositories/MangaFileRepository.cs:48:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "un ExecuteUpdate par fichier, N allers-retours; mise à jour groupée possible"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore/Data/Extensions/IQueryableExtensions.cs:237:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "suppression par lots voulue (pagination); contournement MySQL, pas d'alternative groupée"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Platform/Modularity/ModuleBase.cs:115:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: une seule suppression dans DeleteSettingsAsync"
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Services/StatsService.cs:221:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "sous-requête corrélée dans un Select LINQ, traduite en une seule requête SQL"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/AdminConsole/Repositories/OrganizationUserRepository.cs:147:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: suppressions séquentielles pour un seul utilisateur"
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Server/ManualMigrations/v0.9.2/ManualMigrationNullOutIHasCoverFields.cs:27:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: appels séquentiels, une table chacun; migration unique"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/Pam/Repositories/PamRotationJobRepository.cs:673:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: un seul ExecuteUpdate ensembliste avec Contains"
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/AdminConsole/Repositories/OrganizationRepository.cs:291:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "pas dans une boucle: suppressions séquentielles, une par table, dans DeleteInternalAsync"
+ }
+]

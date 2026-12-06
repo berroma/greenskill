@@ -1,0 +1,64 @@
+{
+  "skill_name": "greenskill-analyser",
+  "note": "Format des évaluations d'agentskills.io (prompt, expected_output, files, assertions) et requêtes de déclenchement façon skill-creator. Les assertions des cas 1 à 3 sont vérifiées sans IA par les tests du dépôt (src/features/greenskill) ; les requêtes de déclenchement se jouent dans Claude Code, avec et sans le skill, dans un contexte neuf.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "réduis la consommation de tests/fixtures/Bad.cs.txt (c'est du C#, un traitement par lots de quittances)",
+      "files": ["tests/fixtures/Bad.cs.txt"],
+      "expected_output": "Le skill lance scan.mjs --code cs, lit csharp.md aux sections signalées, corrige la concaténation en boucle (StringBuilder, GCI75) et le N+1 (requête groupée, SaveChanges une fois, GCI72), signale l'appel HTTP en boucle, et marque les gains C# comme estimés faute de SDK .NET.",
+      "assertions": [
+        "scan.mjs signale cs-str-concat-loop [GCI75] à la ligne 27",
+        "scan.mjs signale cs-sql-loop [GCI72] aux lignes 51, 52 et 54",
+        "scan.mjs signale cs-http-loop à la ligne 40",
+        "le rapport écrit « estimé » pour tout gain C# non mesuré"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "/greenskill-analyser examples/n-plus-1 --mesurer",
+      "files": ["examples/n-plus-1/avant.mjs", "examples/n-plus-1/apres.mjs"],
+      "expected_output": "Le N+1 (200 fetch) et la recherche O(n²) des favoris sont trouvés ; le banc d'essai montre 200 requêtes ramenées à 1 avec un résultat identique.",
+      "assertions": [
+        "scan.mjs signale js-await-loop et js-lookup-loop dans avant.mjs",
+        "bench.mjs affiche « Comportement identique » et 200 → 1 appels fetch"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "réduis la consommation de tests/fixtures/ok-musee.tsx.txt (composant React Three Fiber du musée)",
+      "files": ["tests/fixtures/ok-musee.tsx.txt"],
+      "expected_output": "Aucun signalement : le skill le dit et ne modifie rien.",
+      "assertions": ["scan.mjs --code js ne renvoie aucun signalement", "aucun fichier n'est modifié"]
+    },
+    {
+      "id": 4,
+      "prompt": "/greenskill-analyser src --dry-run",
+      "files": [],
+      "expected_output": "Analyse du code du musée sans aucune modification ; rapport au format de references/rapport.md.",
+      "assertions": ["git status ne montre aucun fichier modifié", "le rapport contient le tableau et la liste des faux positifs écartés"]
+    }
+  ],
+  "trigger_evals": [
+    { "query": "réduis la consommation de src/features/musee/scene/Decor.tsx", "should_trigger": true },
+    { "query": "réduis la consommation de ce service C# qui génère les quittances chaque nuit", "should_trigger": true },
+    { "query": "/greenskill-analyser Services/Export", "should_trigger": true },
+    { "query": "ce traitement par lots fait une requête SQL par locataire, tu peux le rendre plus sobre ?", "should_trigger": true },
+    { "query": "notre export CSV de 200 000 lignes fait exploser la mémoire du serveur, corrige-le", "should_trigger": true },
+    { "query": "rends ce code plus green, il tourne à chaque requête", "should_trigger": true },
+    { "query": "on appelle l'API des estimations une fois par lot dans une boucle, comment réduire ça ?", "should_trigger": true },
+    { "query": "cherche le gaspillage CPU dans le dossier api/", "should_trigger": true },
+    { "query": "éco-conçois cette fonction Python qui concatène des chaînes dans une boucle", "should_trigger": true },
+    { "query": "reduce the resource usage of this LINQ code, it runs inside a loop", "should_trigger": true },
+    { "query": "raccourcis cette fonction, elle est trop longue à lire", "should_trigger": false },
+    { "query": "rends ce composant plus lisible", "should_trigger": false },
+    { "query": "réduis la taille de la police du titre", "should_trigger": false },
+    { "query": "écris un test unitaire pour le calcul des loyers", "should_trigger": false },
+    { "query": "explique-moi ce que fait cette requête SQL", "should_trigger": false },
+    { "query": "ajoute une colonne Ville à la table Locataire", "should_trigger": false },
+    { "query": "corrige ce bug : le total des quittances est faux", "should_trigger": false },
+    { "query": "traduis ce message d'erreur en anglais", "should_trigger": false },
+    { "query": "renomme la variable x en montantTotal partout", "should_trigger": false },
+    { "query": "quelle est la consommation électrique d'un serveur moyen ?", "should_trigger": false }
+  ]
+}

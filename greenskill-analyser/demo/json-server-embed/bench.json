@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03T18:34:55.362Z",
+  "node": "v26.14.0",
+  "platform": "win32 x64",
+  "runs": 30,
+  "warmup": 3,
+  "latencyMs": 20,
+  "before": {
+    "wallMs": 225.63720000000012,
+    "cpuMs": 278.1666666666667,
+    "wallP90": 473.02779999999984,
+    "maxRssMB": 68.3359375,
+    "counters": {},
+    "hash": "da7d3466bcc2d505"
+  },
+  "after": {
+    "wallMs": 1.3824999999999648,
+    "cpuMs": 5.2,
+    "wallP90": 2.09069999999997,
+    "maxRssMB": 69.265625,
+    "counters": {},
+    "hash": "da7d3466bcc2d505"
+  },
+  "sameResult": true,
+  "savedPerRun": {
+    "cpuMs": 272.9666666666667,
+    "wallMs": 224.25470000000016,
+    "requests": 0
+  }
+}

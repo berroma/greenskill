@@ -1,0 +1,152 @@
+// Fichier de test : « expect: <règle> » = ce que scan.mjs doit trouver.
+// Extension .txt : ce code est faux exprès, l'analyse qualité du dépôt ne doit pas le prendre pour du vrai C#.
+// Décor : un traitement par lots d'un logiciel de gestion locative (quittances, baux, export comptable).
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Data.SqlClient;
+using System.IO;
+using System.Linq;
+using System.Net.Http;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Xml.Serialization;
+
+public class QuittancesBatch
+{
+    private static readonly HttpClient Shared = new HttpClient(); // partagé : correct, ne pas signaler
+    private readonly GestionContext _context;
+    private readonly IBailRepository _bailRepository;
+
+    public string Build(List<string> lines, List<string> banned)
+    {
+        string result = "";
+        foreach (var line in lines)
+        {
+            result += line + ";"; // expect: cs-str-concat-loop
+            if (banned.Contains(line)) continue; // expect: cs-linq-loop
+            var re = new Regex("^#"); // expect: cs-regex-loop
+        }
+        return result;
+    }
+
+    public async Task<int> Count(List<string> urls)
+    {
+        var client = new HttpClient(); // expect: cs-httpclient-new
+        int n = 0;
+        foreach (var u in urls)
+        {
+            var r = await client.GetAsync(u); // expect: cs-http-loop
+            n++;
+        }
+        return urls.Count() > 0 ? n : 0; // expect: cs-count-any
+    }
+
+    public void Indexer(List<Locataire> locataires, SqlConnection connection)
+    {
+        foreach (var l in locataires)
+        {
+            using var cmd = new SqlCommand("UPDATE Locataire SET Solde = 0 WHERE Id = @id", connection);
+            cmd.ExecuteNonQuery(); // expect: cs-sql-loop
+            var bail = _context.Baux.FirstOrDefault(b => b.LocataireId == l.Id); // expect: cs-sql-loop
+            var lot = _bailRepository.GetById(l.LotId); // expect: cs-repo-loop
+            _context.SaveChanges(); // expect: cs-sql-loop
+        }
+    }
+
+    public void Relances(IEnumerable<Locataire> locataires) // le paramètre est parcouru deux fois
+    {
+        if (!locataires.Any()) return;
+        foreach (var l in locataires) Console.WriteLine(l.Nom); // expect: cs-multiple-enumeration
+    }
+
+    public decimal Totaux(IEnumerable<Quittance> quittances)
+    {
+        decimal total = 0;
+        for (int i = 0; i < quittances.Count(); i++) // expect: cs-loop-invariant-call
+        {
+            total += quittances.ElementAt(i).Montant; // expect: cs-elementat-loop, cs-multiple-enumeration
+        }
+        return total;
+    }
+
+    public byte[] Export(List<Quittance> quittances)
+    {
+        var tous = _context.Quittances.ToList(); // expect: cs-ef-full-table
+        var tries = tous.OrderBy(q => q.Date).Where(q => q.Montant > 0); // expect: cs-orderby-where
+        var ms = new MemoryStream(); // expect: cs-disposable
+        var serializer = new XmlSerializer(typeof(Quittance), new XmlRootAttribute("Quittance")); // expect: cs-xmlserializer-leak
+        foreach (var q in tries)
+        {
+            foreach (var p in q.GetType().GetProperties()) { } // expect: cs-reflection-loop
+        }
+        return ms.ToArray(); // expect: cs-export-in-memory
+    }
+
+    public string Requete(string ville)
+    {
+        var sql = "SELECT Id, Nom FROM Locataire WHERE Ville = '" + ville + "'"; // expect: cs-sql-concat
+        var etat = GetSoldeAsync().Result; // expect: cs-sync-over-async
+        if (ville.ToLower() == "paris") GC.Collect(); // expect: cs-tolower-compare, cs-gc-collect
+        var vieux = new ArrayList(); // expect: cs-boxing-collection
+        var restants = tous().ToList().Where(x => x > 0); // expect: cs-tolist-chain
+        return sql;
+    }
+
+    public void Attente(List<string> chemins)
+    {
+        foreach (var c in chemins)
+        {
+            if (File.Exists(c)) { } // expect: cs-file-loop
+        }
+        while (true) { System.Threading.Thread.Sleep(1000); } // expect: cs-sleep-loop
+    }
+
+    // Faux positifs à NE PAS signaler :
+    public void Correct(List<Locataire> locataires, HashSet<int> payes, Dictionary<int, Bail> baux, string libelle)
+    {
+        var sb = new StringBuilder();
+        foreach (var l in locataires)
+        {
+            if (payes.Contains(l.Id)) continue;
+            if (baux.ContainsKey(l.Id)) sb.Append(l.Nom).Append(';');
+            if (libelle.Contains("loyer")) sb.Append(';');
+            var total = l.Solde + 1;
+            var compte = 0;
+            compte = compte + 1;
+        }
+        var lu = _context.Baux.Where(b => b.Actif).ToList();
+        using var fichier = new StreamWriter("export.csv");
+    }
+
+    // Faux positifs relevés sur le corpus open source (échantillon de précision, premier passage) :
+    public async Task Corriges(List<Bail> baux, List<int> ids, string url)
+    {
+        foreach (var l in baux)
+        {
+            var ligne = "";
+            ligne += l.Reference + ";"; // déclarée dans la boucle : ne grossit pas d'un tour à l'autre
+            if (l.Echeances.Any(e => e.Impayee)) continue; // la petite collection de l'élément, pas une recherche partagée
+            var premiere = l.Echeances.FirstOrDefault(); // sans prédicat : coût constant
+        }
+        for (int essai = 0; essai < 3; essai++)
+        {
+            var r = await Shared.GetAsync(url); // nouvelle tentative autour d'un seul appel
+            if (r.IsSuccessStatusCode) break;
+        }
+        foreach (var b in baux.Where(x => ids.Contains(x.Id))) { } // la source du foreach n'est évaluée qu'une fois
+        var requete = _context.Baux
+            .Where(b => ids.Contains(b.Id)); // traduit en SQL IN par EF Core
+        await _context.Baux.Where(b => b.Archive).ExecuteDeleteAsync(); // une seule requête, pas de boucle
+        await _context.Lots.Where(l => l.Vendu).ExecuteDeleteAsync();
+        await _context.Quittances
+            .Where(q => q.Annulee)
+            .ExecuteDeleteAsync(); // le Where se referme sur sa ligne : la suppression n'est pas répétée
+        foreach (var b in baux)
+        {
+            var fiche = new Fiche();
+            fiche.Titre += b.Reference + " "; // objet neuf à chaque tour : la chaîne ne grossit pas
+        }
+    }
+}

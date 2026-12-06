@@ -1,0 +1,1757 @@
+{
+ "date": "2026-12-04T03:41:18.088Z",
+ "node": "v24.14.0",
+ "total": {
+  "repos": 57,
+  "files": 167290,
+  "lines": 19173339,
+  "bytes": 747508496,
+  "ms": 252379.38969999997,
+  "high": 4495,
+  "medium": 5309,
+  "low": 14047,
+  "tokensWhole": 186877127,
+  "tokensSkill": 7027742,
+  "tokensSkillHigh": 1496555
+ },
+ "rules": [
+  {
+   "id": "js-lookup-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 3597,
+   "repos": 33
+  },
+  {
+   "id": "cs-linq-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 3377,
+   "repos": 26
+  },
+  {
+   "id": "php-in-array-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 2643,
+   "repos": 6
+  },
+  {
+   "id": "js-await-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 2628,
+   "repos": 24
+  },
+  {
+   "id": "py-lookup-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 876,
+   "repos": 13
+  },
+  {
+   "id": "cs-repo-loop",
+   "sev": "medium",
+   "gci": "GCI72",
+   "count": 784,
+   "repos": 16
+  },
+  {
+   "id": "java-lookup-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 775,
+   "repos": 4
+  },
+  {
+   "id": "php-db-loop",
+   "sev": "high",
+   "gci": "GCI72",
+   "count": 645,
+   "repos": 5
+  },
+  {
+   "id": "cs-sync-over-async",
+   "sev": "medium",
+   "gci": "",
+   "count": 633,
+   "repos": 22
+  },
+  {
+   "id": "js-listener-leak",
+   "sev": "medium",
+   "gci": "",
+   "count": 624,
+   "repos": 30
+  },
+  {
+   "id": "js-dom-query-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 394,
+   "repos": 20
+  },
+  {
+   "id": "cs-disposable",
+   "sev": "medium",
+   "gci": "",
+   "count": 345,
+   "repos": 22
+  },
+  {
+   "id": "py-sleep-poll",
+   "sev": "low",
+   "gci": "",
+   "count": 334,
+   "repos": 5
+  },
+  {
+   "id": "py-read-all",
+   "sev": "low",
+   "gci": "",
+   "count": 331,
+   "repos": 14
+  },
+  {
+   "id": "js-str-concat-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 321,
+   "repos": 21
+  },
+  {
+   "id": "cs-reflection-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 312,
+   "repos": 23
+  },
+  {
+   "id": "js-layout-thrash",
+   "sev": "medium",
+   "gci": "",
+   "count": 305,
+   "repos": 19
+  },
+  {
+   "id": "cs-multiple-enumeration",
+   "sev": "medium",
+   "gci": "",
+   "count": 298,
+   "repos": 19
+  },
+  {
+   "id": "cs-sql-concat",
+   "sev": "medium",
+   "gci": "",
+   "count": 290,
+   "repos": 18
+  },
+  {
+   "id": "cs-sql-loop",
+   "sev": "high",
+   "gci": "GCI72",
+   "count": 282,
+   "repos": 18
+  },
+  {
+   "id": "cs-file-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 281,
+   "repos": 18
+  },
+  {
+   "id": "cs-export-in-memory",
+   "sev": "medium",
+   "gci": "",
+   "count": 269,
+   "repos": 21
+  },
+  {
+   "id": "cs-tolower-compare",
+   "sev": "low",
+   "gci": "",
+   "count": 256,
+   "repos": 16
+  },
+  {
+   "id": "js-sync-io-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 219,
+   "repos": 18
+  },
+  {
+   "id": "java-pattern-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 213,
+   "repos": 4
+  },
+  {
+   "id": "sql-select-star",
+   "sev": "low",
+   "gci": "",
+   "count": 170,
+   "repos": 22
+  },
+  {
+   "id": "js-spread-accumulate",
+   "sev": "medium",
+   "gci": "",
+   "count": 145,
+   "repos": 12
+  },
+  {
+   "id": "py-db-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 134,
+   "repos": 4
+  },
+  {
+   "id": "py-regex-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 133,
+   "repos": 9
+  },
+  {
+   "id": "js-sort-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 130,
+   "repos": 23
+  },
+  {
+   "id": "cs-boxing-collection",
+   "sev": "low",
+   "gci": "",
+   "count": 129,
+   "repos": 4
+  },
+  {
+   "id": "js-heavy-import",
+   "sev": "medium",
+   "gci": "",
+   "count": 121,
+   "repos": 5
+  },
+  {
+   "id": "js-polling",
+   "sev": "low",
+   "gci": "",
+   "count": 120,
+   "repos": 22
+  },
+  {
+   "id": "py-str-concat-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 117,
+   "repos": 8
+  },
+  {
+   "id": "js-net-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 116,
+   "repos": 10
+  },
+  {
+   "id": "php-io-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 112,
+   "repos": 5
+  },
+  {
+   "id": "js-regex-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 109,
+   "repos": 17
+  },
+  {
+   "id": "js-observer-leak",
+   "sev": "medium",
+   "gci": "",
+   "count": 105,
+   "repos": 16
+  },
+  {
+   "id": "cs-str-concat-loop",
+   "sev": "high",
+   "gci": "GCI75",
+   "count": 96,
+   "repos": 15
+  },
+  {
+   "id": "cs-sleep-loop",
+   "sev": "low",
+   "gci": "",
+   "count": 95,
+   "repos": 17
+  },
+  {
+   "id": "py-pandas-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 86,
+   "repos": 7
+  },
+  {
+   "id": "py-open-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 85,
+   "repos": 9
+  },
+  {
+   "id": "r3f-dispose",
+   "sev": "low",
+   "gci": "",
+   "count": 85,
+   "repos": 4
+  },
+  {
+   "id": "java-resource",
+   "sev": "medium",
+   "gci": "",
+   "count": 80,
+   "repos": 4
+  },
+  {
+   "id": "java-net-db-loop",
+   "sev": "high",
+   "gci": "GCI72",
+   "count": 77,
+   "repos": 4
+  },
+  {
+   "id": "php-count-in-for",
+   "sev": "low",
+   "gci": "GCI69",
+   "count": 65,
+   "repos": 5
+  },
+  {
+   "id": "react-effect-no-deps",
+   "sev": "medium",
+   "gci": "",
+   "count": 59,
+   "repos": 8
+  },
+  {
+   "id": "cs-httpclient-new",
+   "sev": "medium",
+   "gci": "",
+   "count": 58,
+   "repos": 15
+  },
+  {
+   "id": "js-json-clone",
+   "sev": "medium",
+   "gci": "",
+   "count": 57,
+   "repos": 13
+  },
+  {
+   "id": "py-deepcopy-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 48,
+   "repos": 5
+  },
+  {
+   "id": "py-net-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 46,
+   "repos": 3
+  },
+  {
+   "id": "cs-elementat-loop",
+   "sev": "medium",
+   "gci": "GCI87",
+   "count": 41,
+   "repos": 12
+  },
+  {
+   "id": "cs-loop-invariant-call",
+   "sev": "medium",
+   "gci": "GCI69",
+   "count": 28,
+   "repos": 9
+  },
+  {
+   "id": "java-str-concat-loop",
+   "sev": "high",
+   "gci": "GCI75",
+   "count": 26,
+   "repos": 4
+  },
+  {
+   "id": "cs-ef-full-table",
+   "sev": "medium",
+   "gci": "",
+   "count": 24,
+   "repos": 6
+  },
+  {
+   "id": "cs-regex-loop",
+   "sev": "medium",
+   "gci": "",
+   "count": 18,
+   "repos": 8
+  },
+  {
+   "id": "r3f-setstate-frame",
+   "sev": "high",
+   "gci": "",
+   "count": 17,
+   "repos": 7
+  },
+  {
+   "id": "cs-tolist-chain",
+   "sev": "low",
+   "gci": "",
+   "count": 16,
+   "repos": 7
+  },
+  {
+   "id": "cs-count-any",
+   "sev": "low",
+   "gci": "",
+   "count": 15,
+   "repos": 6
+  },
+  {
+   "id": "r3f-resource-in-render",
+   "sev": "medium",
+   "gci": "",
+   "count": 15,
+   "repos": 1
+  },
+  {
+   "id": "js-interval-leak",
+   "sev": "medium",
+   "gci": "",
+   "count": 12,
+   "repos": 8
+  },
+  {
+   "id": "cs-http-loop",
+   "sev": "high",
+   "gci": "",
+   "count": 11,
+   "repos": 5
+  },
+  {
+   "id": "cs-gc-collect",
+   "sev": "medium",
+   "gci": "GCI86",
+   "count": 11,
+   "repos": 7
+  },
+  {
+   "id": "py-iterrows",
+   "sev": "medium",
+   "gci": "",
+   "count": 4,
+   "repos": 1
+  },
+  {
+   "id": "r3f-frameloop",
+   "sev": "low",
+   "gci": "",
+   "count": 2,
+   "repos": 1
+  },
+  {
+   "id": "cs-orderby-where",
+   "sev": "low",
+   "gci": "GCI91",
+   "count": 1,
+   "repos": 1
+  }
+ ],
+ "langs": [
+  {
+   "lang": "py",
+   "lines": 1564250,
+   "findings": 2229,
+   "perKloc": 1.4249640402748922
+  },
+  {
+   "lang": "cs",
+   "lines": 5798898,
+   "findings": 7749,
+   "perKloc": 1.3362883775503553
+  },
+  {
+   "lang": "js",
+   "lines": 6037540,
+   "findings": 9199,
+   "perKloc": 1.5236337978713184
+  },
+  {
+   "lang": "java",
+   "lines": 1879597,
+   "findings": 1184,
+   "perKloc": 0.6299222652515406
+  },
+  {
+   "lang": "php",
+   "lines": 3893054,
+   "findings": 3490,
+   "perKloc": 0.896468428128662
+  }
+ ],
+ "linesPerSecond": 75970.30416307406,
+ "repos": [
+  {
+   "lang": "cs",
+   "repo": "abpframework/abp",
+   "commit": "7658b3b3b3a553636b0165225506354e869b33d1",
+   "files": 7121,
+   "lines": 376964,
+   "bytes": 12872508,
+   "ms": 9242,
+   "langLines": {
+    "py": 926,
+    "cs": 309036,
+    "js": 67002
+   },
+   "counts": {
+    "high": 31,
+    "medium": 175,
+    "low": 463
+   },
+   "tokensWhole": 3218127,
+   "tokensSkill": 179873,
+   "tokensSkillHigh": 15549,
+   "findings": 669
+  },
+  {
+   "lang": "cs",
+   "repo": "App-vNext/Polly",
+   "commit": "786dfd36d4c6f1d5d431f1e79a48f274b5b7f6e6",
+   "files": 400,
+   "lines": 36031,
+   "bytes": 1842117,
+   "ms": 460,
+   "langLines": {
+    "cs": 36031
+   },
+   "counts": {
+    "high": 0,
+    "medium": 13,
+    "low": 2
+   },
+   "tokensWhole": 460529,
+   "tokensSkill": 10066,
+   "tokensSkillHigh": 1708,
+   "findings": 15
+  },
+  {
+   "lang": "cs",
+   "repo": "bitwarden/server",
+   "commit": "72b095edc6e012c1d1ff8da1341430603ef7c57c",
+   "files": 3797,
+   "lines": 264698,
+   "bytes": 10431204,
+   "ms": 4439,
+   "langLines": {
+    "cs": 263275,
+    "js": 1423
+   },
+   "counts": {
+    "high": 13,
+    "medium": 132,
+    "low": 204
+   },
+   "tokensWhole": 2607801,
+   "tokensSkill": 109269,
+   "tokensSkillHigh": 12375,
+   "findings": 349
+  },
+  {
+   "lang": "cs",
+   "repo": "ClosedXML/ClosedXML",
+   "commit": "057f5976c788d97e8eac86d1a528bd5411d9386e",
+   "files": 741,
+   "lines": 101570,
+   "bytes": 3861347,
+   "ms": 2086,
+   "langLines": {
+    "cs": 101542,
+    "py": 28
+   },
+   "counts": {
+    "high": 1,
+    "medium": 25,
+    "low": 56
+   },
+   "tokensWhole": 965337,
+   "tokensSkill": 27961,
+   "tokensSkillHigh": 6542,
+   "findings": 82
+  },
+  {
+   "lang": "cs",
+   "repo": "DapperLib/Dapper",
+   "commit": "b5e17f95e19ab8c10d0287bda1c3f16951c20a5f",
+   "files": 63,
+   "lines": 12252,
+   "bytes": 606420,
+   "ms": 92,
+   "langLines": {
+    "cs": 12252
+   },
+   "counts": {
+    "high": 3,
+    "medium": 5,
+    "low": 32
+   },
+   "tokensWhole": 151605,
+   "tokensSkill": 16028,
+   "tokensSkillHigh": 7383,
+   "findings": 40
+  },
+  {
+   "lang": "cs",
+   "repo": "dotnet-architecture/eShopOnWeb",
+   "commit": "4da8212117e87d808d4bbc7da6286fd2147ce606",
+   "files": 200,
+   "lines": 6535,
+   "bytes": 204572,
+   "ms": 166,
+   "langLines": {
+    "cs": 6533,
+    "js": 2
+   },
+   "counts": {
+    "high": 0,
+    "medium": 5,
+    "low": 7
+   },
+   "tokensWhole": 51143,
+   "tokensSkill": 9006,
+   "tokensSkillHigh": 1708,
+   "findings": 12
+  },
+  {
+   "lang": "cs",
+   "repo": "dotnet/eShop",
+   "commit": "f75cb1d7f56b6a65dbe0eb578a3e8317a542d6bd",
+   "files": 485,
+   "lines": 19889,
+   "bytes": 698110,
+   "ms": 393,
+   "langLines": {
+    "js": 1152,
+    "cs": 18737
+   },
+   "counts": {
+    "high": 2,
+    "medium": 11,
+    "low": 11
+   },
+   "tokensWhole": 174528,
+   "tokensSkill": 14907,
+   "tokensSkillHigh": 6942,
+   "findings": 24
+  },
+  {
+   "lang": "cs",
+   "repo": "duplicati/duplicati",
+   "commit": "24e6ebe2735950a6b2d5ba3b49dc11edc0187453",
+   "files": 1532,
+   "lines": 343458,
+   "bytes": 16182637,
+   "ms": 2500,
+   "langLines": {
+    "cs": 330767,
+    "js": 10461,
+    "py": 2230
+   },
+   "counts": {
+    "high": 45,
+    "medium": 266,
+    "low": 224
+   },
+   "tokensWhole": 4045659,
+   "tokensSkill": 185477,
+   "tokensSkillHigh": 22345,
+   "findings": 535
+  },
+  {
+   "lang": "cs",
+   "repo": "grandnode/grandnode2",
+   "commit": "1920b1185609d5c1cb7db08fcd5c8df6619235f9",
+   "files": 4123,
+   "lines": 325431,
+   "bytes": 13568519,
+   "ms": 4372,
+   "langLines": {
+    "cs": 295557,
+    "js": 29874
+   },
+   "counts": {
+    "high": 23,
+    "medium": 402,
+    "low": 459
+   },
+   "tokensWhole": 3392130,
+   "tokensSkill": 287545,
+   "tokensSkillHigh": 39359,
+   "findings": 884
+  },
+  {
+   "lang": "cs",
+   "repo": "HangfireIO/Hangfire",
+   "commit": "8f9f3fc47b66713a8fef8b4d682db93db8719375",
+   "files": 358,
+   "lines": 54018,
+   "bytes": 2107207,
+   "ms": 427,
+   "langLines": {
+    "cs": 53397,
+    "js": 621
+   },
+   "counts": {
+    "high": 1,
+    "medium": 11,
+    "low": 13
+   },
+   "tokensWhole": 526802,
+   "tokensSkill": 15050,
+   "tokensSkillHigh": 6355,
+   "findings": 25
+  },
+  {
+   "lang": "cs",
+   "repo": "Jackett/Jackett",
+   "commit": "003161eb874e01c77ab79890212afe260c9a614a",
+   "files": 261,
+   "lines": 47853,
+   "bytes": 2098037,
+   "ms": 400,
+   "langLines": {
+    "js": 4228,
+    "cs": 43625
+   },
+   "counts": {
+    "high": 4,
+    "medium": 32,
+    "low": 77
+   },
+   "tokensWhole": 524509,
+   "tokensSkill": 40728,
+   "tokensSkillHigh": 9439,
+   "findings": 113
+  },
+  {
+   "lang": "cs",
+   "repo": "jellyfin/jellyfin",
+   "commit": "9514e36f7eb67aa0b357d1da3d802ea2808f985a",
+   "files": 1769,
+   "lines": 229742,
+   "bytes": 8554108,
+   "ms": 2195,
+   "langLines": {
+    "cs": 229742
+   },
+   "counts": {
+    "high": 30,
+    "medium": 147,
+    "low": 232
+   },
+   "tokensWhole": 2138527,
+   "tokensSkill": 121540,
+   "tokensSkillHigh": 15873,
+   "findings": 409
+  },
+  {
+   "lang": "cs",
+   "repo": "JoshClose/CsvHelper",
+   "commit": "b4151b6dbafc90de35a3016ba96218ecc4e6f88c",
+   "files": 145,
+   "lines": 40810,
+   "bytes": 1764456,
+   "ms": 249,
+   "langLines": {
+    "cs": 40810
+   },
+   "counts": {
+    "high": 0,
+    "medium": 28,
+    "low": 29
+   },
+   "tokensWhole": 441114,
+   "tokensSkill": 23519,
+   "tokensSkillHigh": 1708,
+   "findings": 57
+  },
+  {
+   "lang": "cs",
+   "repo": "Kareadita/Kavita",
+   "commit": "1f54e77c40517dc4d4b189ea45eac96833d2fc7b",
+   "files": 2237,
+   "lines": 207021,
+   "bytes": 7908186,
+   "ms": 2395,
+   "langLines": {
+    "cs": 127709,
+    "py": 718,
+    "js": 78594
+   },
+   "counts": {
+    "high": 51,
+    "medium": 147,
+    "low": 349
+   },
+   "tokensWhole": 1977047,
+   "tokensSkill": 152432,
+   "tokensSkillHigh": 20775,
+   "findings": 547
+  },
+  {
+   "lang": "cs",
+   "repo": "MassTransit/MassTransit",
+   "commit": "d9f61f764c802785cc9a4be92547d8f5b63018d4",
+   "files": 4309,
+   "lines": 269508,
+   "bytes": 9977546,
+   "ms": 4304,
+   "langLines": {
+    "cs": 269508
+   },
+   "counts": {
+    "high": 4,
+    "medium": 69,
+    "low": 77
+   },
+   "tokensWhole": 2494387,
+   "tokensSkill": 44367,
+   "tokensSkillHigh": 7760,
+   "findings": 150
+  },
+  {
+   "lang": "cs",
+   "repo": "nopSolutions/nopCommerce",
+   "commit": "59c20bedbe75e11b0091d88d6bd38205acf280fe",
+   "files": 3707,
+   "lines": 428196,
+   "bytes": 17424873,
+   "ms": 5671,
+   "langLines": {
+    "cs": 356034,
+    "js": 72162
+   },
+   "counts": {
+    "high": 22,
+    "medium": 274,
+    "low": 414
+   },
+   "tokensWhole": 4356218,
+   "tokensSkill": 219059,
+   "tokensSkillHigh": 12451,
+   "findings": 710
+  },
+  {
+   "lang": "cs",
+   "repo": "OrchardCMS/OrchardCore",
+   "commit": "8fdaafbaf7d9355882ebb6c9b4cc8be7de1ab4d7",
+   "files": 6890,
+   "lines": 570173,
+   "bytes": 22673952,
+   "ms": 4635,
+   "langLines": {
+    "py": 682,
+    "cs": 370964,
+    "js": 198527
+   },
+   "counts": {
+    "high": 84,
+    "medium": 595,
+    "low": 729
+   },
+   "tokensWhole": 5668488,
+   "tokensSkill": 683611,
+   "tokensSkillHigh": 48278,
+   "findings": 1408
+  },
+  {
+   "lang": "cs",
+   "repo": "PowerShell/PowerShell",
+   "commit": "a9cd0454d4d8e47d158b36b913dd3b73638ed01c",
+   "files": 1153,
+   "lines": 727894,
+   "bytes": 29385305,
+   "ms": 4433,
+   "langLines": {
+    "cs": 727894
+   },
+   "counts": {
+    "high": 14,
+    "medium": 176,
+    "low": 289
+   },
+   "tokensWhole": 7346326,
+   "tokensSkill": 158405,
+   "tokensSkillHigh": 9812,
+   "findings": 479
+  },
+  {
+   "lang": "cs",
+   "repo": "ppy/osu",
+   "commit": "78282ec7ff692bc06498313a341cb7b300f349b6",
+   "files": 3732,
+   "lines": 420189,
+   "bytes": 16092221,
+   "ms": 3398,
+   "langLines": {
+    "cs": 420189
+   },
+   "counts": {
+    "high": 0,
+    "medium": 95,
+    "low": 179
+   },
+   "tokensWhole": 4023055,
+   "tokensSkill": 84398,
+   "tokensSkillHigh": 1708,
+   "findings": 274
+  },
+  {
+   "lang": "cs",
+   "repo": "quartznet/quartznet",
+   "commit": "2d65f1a07e4bc305d0086f44cf85578fed3503f7",
+   "files": 1304,
+   "lines": 290209,
+   "bytes": 12863201,
+   "ms": 2341,
+   "langLines": {
+    "js": 990,
+    "cs": 289219
+   },
+   "counts": {
+    "high": 35,
+    "medium": 107,
+    "low": 49
+   },
+   "tokensWhole": 3215800,
+   "tokensSkill": 67311,
+   "tokensSkillHigh": 21287,
+   "findings": 191
+  },
+  {
+   "lang": "cs",
+   "repo": "restsharp/RestSharp",
+   "commit": "6da3160c6a201af4ae4189ef865ca063cb66aa68",
+   "files": 129,
+   "lines": 11004,
+   "bytes": 479776,
+   "ms": 99,
+   "langLines": {
+    "cs": 11004
+   },
+   "counts": {
+    "high": 0,
+    "medium": 6,
+    "low": 13
+   },
+   "tokensWhole": 119944,
+   "tokensSkill": 11656,
+   "tokensSkillHigh": 1708,
+   "findings": 19
+  },
+  {
+   "lang": "cs",
+   "repo": "ShareX/ShareX",
+   "commit": "9a806cad31da045b8d474f406a2ddc20280a86df",
+   "files": 1467,
+   "lines": 294712,
+   "bytes": 11676633,
+   "ms": 1468,
+   "langLines": {
+    "cs": 294712
+   },
+   "counts": {
+    "high": 3,
+    "medium": 164,
+    "low": 82
+   },
+   "tokensWhole": 2919158,
+   "tokensSkill": 79887,
+   "tokensSkillHigh": 7203,
+   "findings": 249
+  },
+  {
+   "lang": "cs",
+   "repo": "simplcommerce/SimplCommerce",
+   "commit": "3472ba02a6f2d9b6bdca7f7fb84957176aa799dc",
+   "files": 994,
+   "lines": 47382,
+   "bytes": 1677970,
+   "ms": 350,
+   "langLines": {
+    "cs": 37277,
+    "js": 10105
+   },
+   "counts": {
+    "high": 3,
+    "medium": 14,
+    "low": 82
+   },
+   "tokensWhole": 419493,
+   "tokensSkill": 33419,
+   "tokensSkillHigh": 7040,
+   "findings": 99
+  },
+  {
+   "lang": "cs",
+   "repo": "smartstore/Smartstore",
+   "commit": "3677bbdee48758f7b5a9b378520c77ad15fb2dd9",
+   "files": 3218,
+   "lines": 390652,
+   "bytes": 14238392,
+   "ms": 2665,
+   "langLines": {
+    "py": 48,
+    "cs": 362682,
+    "js": 27922
+   },
+   "counts": {
+    "high": 86,
+    "medium": 123,
+    "low": 403
+   },
+   "tokensWhole": 3559598,
+   "tokensSkill": 180793,
+   "tokensSkillHigh": 30030,
+   "findings": 612
+  },
+  {
+   "lang": "cs",
+   "repo": "Sonarr/Sonarr",
+   "commit": "03f822c78293981e6e1459fbce59d11476b2107f",
+   "files": 3341,
+   "lines": 256202,
+   "bytes": 8631918,
+   "ms": 1938,
+   "langLines": {
+    "js": 91278,
+    "cs": 164924
+   },
+   "counts": {
+    "high": 14,
+    "medium": 75,
+    "low": 305
+   },
+   "tokensWhole": 2157980,
+   "tokensSkill": 106629,
+   "tokensSkillHigh": 11891,
+   "findings": 394
+  },
+  {
+   "lang": "cs",
+   "repo": "Squidex/squidex",
+   "commit": "7b840ccedcd0b68a0449fede362fe4230622a937",
+   "files": 2644,
+   "lines": 218562,
+   "bytes": 7318449,
+   "ms": 2707,
+   "langLines": {
+    "cs": 145681,
+    "js": 72881
+   },
+   "counts": {
+    "high": 31,
+    "medium": 56,
+    "low": 96
+   },
+   "tokensWhole": 1829612,
+   "tokensSkill": 55149,
+   "tokensSkillHigh": 20121,
+   "findings": 183
+  },
+  {
+   "lang": "cs",
+   "repo": "umbraco/Umbraco-CMS",
+   "commit": "674423e46e069e5cd78095938c6e2364d24a131f",
+   "files": 14509,
+   "lines": 945052,
+   "bytes": 36883885,
+   "ms": 15622,
+   "langLines": {
+    "cs": 479797,
+    "js": 465255
+   },
+   "counts": {
+    "high": 80,
+    "medium": 634,
+    "low": 612
+   },
+   "tokensWhole": 9220971,
+   "tokensSkill": 363579,
+   "tokensSkillHigh": 28464,
+   "findings": 1326
+  },
+  {
+   "lang": "ts",
+   "repo": "excalidraw/excalidraw",
+   "commit": "6515c7d22aae3a65a3d2906e35896a0e7ad61672",
+   "files": 605,
+   "lines": 166816,
+   "bytes": 5076797,
+   "ms": 883,
+   "langLines": {
+    "js": 166816
+   },
+   "counts": {
+    "high": 43,
+    "medium": 45,
+    "low": 87
+   },
+   "tokensWhole": 1269199,
+   "tokensSkill": 41411,
+   "tokensSkillHigh": 10730,
+   "findings": 175
+  },
+  {
+   "lang": "ts",
+   "repo": "immich-app/immich",
+   "commit": "0bdedb2afa47aa7babed7e7b91b46050ed157d20",
+   "files": 744,
+   "lines": 100306,
+   "bytes": 3423507,
+   "ms": 920,
+   "langLines": {
+    "js": 91401,
+    "py": 4022,
+    "java": 4883
+   },
+   "counts": {
+    "high": 122,
+    "medium": 16,
+    "low": 42
+   },
+   "tokensWhole": 855877,
+   "tokensSkill": 43878,
+   "tokensSkillHigh": 29742,
+   "findings": 180
+  },
+  {
+   "lang": "ts",
+   "repo": "medusajs/medusa",
+   "commit": "db8de990b6870aa0b3b1dec081cfe44fe9b6002b",
+   "files": 9687,
+   "lines": 980574,
+   "bytes": 30849405,
+   "ms": 9376,
+   "langLines": {
+    "js": 980096,
+    "py": 478
+   },
+   "counts": {
+    "high": 391,
+    "medium": 99,
+    "low": 719
+   },
+   "tokensWhole": 7712351,
+   "tokensSkill": 253916,
+   "tokensSkillHigh": 78403,
+   "findings": 1209
+  },
+  {
+   "lang": "ts",
+   "repo": "mrdoob/three.js",
+   "commit": "644b46b2c7e2d71dc2215a712560c9c6654e2e1d",
+   "files": 931,
+   "lines": 267105,
+   "bytes": 7494195,
+   "ms": 1304,
+   "langLines": {
+    "js": 267105
+   },
+   "counts": {
+    "high": 30,
+    "medium": 90,
+    "low": 247
+   },
+   "tokensWhole": 1873549,
+   "tokensSkill": 70863,
+   "tokensSkillHigh": 9188,
+   "findings": 367
+  },
+  {
+   "lang": "ts",
+   "repo": "nestjs/nest",
+   "commit": "1d4240ead2bfd5535ed7b16c62303db80cc0eeaa",
+   "files": 1630,
+   "lines": 97431,
+   "bytes": 3083800,
+   "ms": 1343,
+   "langLines": {
+    "js": 97431
+   },
+   "counts": {
+    "high": 34,
+    "medium": 1,
+    "low": 54
+   },
+   "tokensWhole": 770950,
+   "tokensSkill": 24255,
+   "tokensSkillHigh": 11338,
+   "findings": 89
+  },
+  {
+   "lang": "ts",
+   "repo": "outline/outline",
+   "commit": "33456d9631e71bdc5d8eaddf228a806a65a51311",
+   "files": 2034,
+   "lines": 283732,
+   "bytes": 8461038,
+   "ms": 988,
+   "langLines": {
+    "js": 283732
+   },
+   "counts": {
+    "high": 226,
+    "medium": 64,
+    "low": 133
+   },
+   "tokensWhole": 2115260,
+   "tokensSkill": 86114,
+   "tokensSkillHigh": 46467,
+   "findings": 423
+  },
+  {
+   "lang": "ts",
+   "repo": "pmndrs/drei",
+   "commit": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823",
+   "files": 172,
+   "lines": 23255,
+   "bytes": 891756,
+   "ms": 107,
+   "langLines": {
+    "js": 23255
+   },
+   "counts": {
+    "high": 4,
+    "medium": 36,
+    "low": 11
+   },
+   "tokensWhole": 222939,
+   "tokensSkill": 17305,
+   "tokensSkillHigh": 4069,
+   "findings": 51
+  },
+  {
+   "lang": "ts",
+   "repo": "pmndrs/react-three-fiber",
+   "commit": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+   "files": 48,
+   "lines": 6400,
+   "bytes": 219115,
+   "ms": 23,
+   "langLines": {
+    "js": 6400
+   },
+   "counts": {
+    "high": 3,
+    "medium": 2,
+    "low": 15
+   },
+   "tokensWhole": 54779,
+   "tokensSkill": 9695,
+   "tokensSkillHigh": 4272,
+   "findings": 20
+  },
+  {
+   "lang": "ts",
+   "repo": "strapi/strapi",
+   "commit": "af5c2414d51f356f5af3b58757c9315b335ab65e",
+   "files": 3589,
+   "lines": 398372,
+   "bytes": 12682343,
+   "ms": 4471,
+   "langLines": {
+    "js": 398372
+   },
+   "counts": {
+    "high": 606,
+    "medium": 174,
+    "low": 298
+   },
+   "tokensWhole": 3170586,
+   "tokensSkill": 226896,
+   "tokensSkillHigh": 125254,
+   "findings": 1078
+  },
+  {
+   "lang": "ts",
+   "repo": "twentyhq/twenty",
+   "commit": "f83e0c59856759efb692dfb59da39eec6aa2ede0",
+   "files": 32127,
+   "lines": 1968598,
+   "bytes": 87962668,
+   "ms": 43551,
+   "langLines": {
+    "js": 1963693,
+    "py": 4905
+   },
+   "counts": {
+    "high": 1252,
+    "medium": 183,
+    "low": 1193
+   },
+   "tokensWhole": 21990667,
+   "tokensSkill": 551663,
+   "tokensSkillHigh": 270233,
+   "findings": 2628
+  },
+  {
+   "lang": "ts",
+   "repo": "typicode/json-server",
+   "commit": "89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea",
+   "files": 10,
+   "lines": 927,
+   "bytes": 24394,
+   "ms": 13,
+   "langLines": {
+    "js": 927
+   },
+   "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 4
+   },
+   "tokensWhole": 6099,
+   "tokensSkill": 4149,
+   "tokensSkillHigh": 1708,
+   "findings": 4
+  },
+  {
+   "lang": "py",
+   "repo": "apache/airflow",
+   "commit": "e317cdc9e4b9fcd4e684350f66bd0dfcdf27b9a5",
+   "files": 5078,
+   "lines": 1029088,
+   "bytes": 42554935,
+   "ms": 9387,
+   "langLines": {
+    "py": 847226,
+    "js": 171361,
+    "java": 10501
+   },
+   "counts": {
+    "high": 184,
+    "medium": 143,
+    "low": 1046
+   },
+   "tokensWhole": 10638734,
+   "tokensSkill": 415742,
+   "tokensSkillHigh": 62446,
+   "findings": 1373
+  },
+  {
+   "lang": "py",
+   "repo": "django/django",
+   "commit": "5b0c26e7f6165433e212b27939e6e7940e0eb471",
+   "files": 888,
+   "lines": 158388,
+   "bytes": 5768808,
+   "ms": 2072,
+   "langLines": {
+    "py": 154070,
+    "js": 4318
+   },
+   "counts": {
+    "high": 10,
+    "medium": 57,
+    "low": 220
+   },
+   "tokensWhole": 1442202,
+   "tokensSkill": 83274,
+   "tokensSkillHigh": 5855,
+   "findings": 287
+  },
+  {
+   "lang": "py",
+   "repo": "encode/httpx",
+   "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+   "files": 23,
+   "lines": 8850,
+   "bytes": 293184,
+   "ms": 114,
+   "langLines": {
+    "py": 8850
+   },
+   "counts": {
+    "high": 0,
+    "medium": 1,
+    "low": 12
+   },
+   "tokensWhole": 73296,
+   "tokensSkill": 6149,
+   "tokensSkillHigh": 1708,
+   "findings": 13
+  },
+  {
+   "lang": "py",
+   "repo": "frappe/erpnext",
+   "commit": "f0d4fdeb68ea213fbe8b627e795cf00fe622abad",
+   "files": 3511,
+   "lines": 435680,
+   "bytes": 13943305,
+   "ms": 6069,
+   "langLines": {
+    "py": 308449,
+    "js": 127231
+   },
+   "counts": {
+    "high": 45,
+    "medium": 72,
+    "low": 430
+   },
+   "tokensWhole": 3485826,
+   "tokensSkill": 139222,
+   "tokensSkillHigh": 16055,
+   "findings": 547
+  },
+  {
+   "lang": "py",
+   "repo": "pallets/flask",
+   "commit": "49943b5a94413a530761350f04e896f76e8d620e",
+   "files": 24,
+   "lines": 9590,
+   "bytes": 359914,
+   "ms": 60,
+   "langLines": {
+    "py": 9590
+   },
+   "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 5
+   },
+   "tokensWhole": 89979,
+   "tokensSkill": 3907,
+   "tokensSkillHigh": 1708,
+   "findings": 5
+  },
+  {
+   "lang": "py",
+   "repo": "psf/requests",
+   "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+   "files": 20,
+   "lines": 6423,
+   "bytes": 222664,
+   "ms": 33,
+   "langLines": {
+    "py": 6423
+   },
+   "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 7
+   },
+   "tokensWhole": 55666,
+   "tokensSkill": 4139,
+   "tokensSkillHigh": 1708,
+   "findings": 7
+  },
+  {
+   "lang": "py",
+   "repo": "saleor/saleor",
+   "commit": "da46ac5af72c1e3c46b9297ab0b5a485b600e866",
+   "files": 1156,
+   "lines": 204815,
+   "bytes": 7500668,
+   "ms": 1689,
+   "langLines": {
+    "py": 204815
+   },
+   "counts": {
+    "high": 31,
+    "medium": 13,
+    "low": 64
+   },
+   "tokensWhole": 1875167,
+   "tokensSkill": 31936,
+   "tokensSkillHigh": 10499,
+   "findings": 108
+  },
+  {
+   "lang": "java",
+   "repo": "apache/fineract",
+   "commit": "2f7c119e489d2bc865eff8a07cdccda4ebd0d1bd",
+   "files": 5890,
+   "lines": 603261,
+   "bytes": 30181726,
+   "ms": 12782,
+   "langLines": {
+    "py": 543,
+    "java": 602718
+   },
+   "counts": {
+    "high": 27,
+    "medium": 59,
+    "low": 114
+   },
+   "tokensWhole": 7545432,
+   "tokensSkill": 83143,
+   "tokensSkillHigh": 13455,
+   "findings": 200
+  },
+  {
+   "lang": "java",
+   "repo": "apache/ofbiz-framework",
+   "commit": "b620f5beaebdde3f279c94a0aefd256a902fc57c",
+   "files": 1205,
+   "lines": 360031,
+   "bytes": 16865481,
+   "ms": 3032,
+   "langLines": {
+    "java": 347063,
+    "js": 12968
+   },
+   "counts": {
+    "high": 14,
+    "medium": 87,
+    "low": 340
+   },
+   "tokensWhole": 4216370,
+   "tokensSkill": 149782,
+   "tokensSkillHigh": 9627,
+   "findings": 441
+  },
+  {
+   "lang": "java",
+   "repo": "jhipster/jhipster-sample-app",
+   "commit": "6b000b5d23a36c45e01472471b84a44fa2464044",
+   "files": 267,
+   "lines": 12906,
+   "bytes": 444893,
+   "ms": 367,
+   "langLines": {
+    "js": 7442,
+    "java": 5464
+   },
+   "counts": {
+    "high": 2,
+    "medium": 0,
+    "low": 13
+   },
+   "tokensWhole": 111223,
+   "tokensSkill": 7596,
+   "tokensSkillHigh": 4086,
+   "findings": 15
+  },
+  {
+   "lang": "java",
+   "repo": "keycloak/keycloak",
+   "commit": "29a5f19e8804b77d938c5c4899bc15acfc67be2f",
+   "files": 6846,
+   "lines": 833231,
+   "bytes": 31322800,
+   "ms": 12993,
+   "langLines": {
+    "py": 145,
+    "java": 729243,
+    "js": 103843
+   },
+   "counts": {
+    "high": 52,
+    "medium": 105,
+    "low": 310
+   },
+   "tokensWhole": 7830700,
+   "tokensSkill": 154003,
+   "tokensSkillHigh": 17140,
+   "findings": 467
+  },
+  {
+   "lang": "java",
+   "repo": "openmrs/openmrs-core",
+   "commit": "971fa87bb99162c2270b87087edb0dec67f1c0e9",
+   "files": 957,
+   "lines": 181943,
+   "bytes": 6379197,
+   "ms": 2316,
+   "langLines": {
+    "java": 177774,
+    "js": 4169
+   },
+   "counts": {
+    "high": 44,
+    "medium": 61,
+    "low": 87
+   },
+   "tokensWhole": 1594799,
+   "tokensSkill": 51296,
+   "tokensSkillHigh": 11715,
+   "findings": 192
+  },
+  {
+   "lang": "java",
+   "repo": "spring-projects/spring-petclinic",
+   "commit": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+   "files": 30,
+   "lines": 1951,
+   "bytes": 61243,
+   "ms": 373,
+   "langLines": {
+    "java": 1951
+   },
+   "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "tokensWhole": 15311,
+   "tokensSkill": 1708,
+   "tokensSkillHigh": 1708,
+   "findings": 0
+  },
+  {
+   "lang": "php",
+   "repo": "akaunting/akaunting",
+   "commit": "8f4f189031f4a951db21b317f6b66de501dcbaa0",
+   "files": 3952,
+   "lines": 286443,
+   "bytes": 10435060,
+   "ms": 6317,
+   "langLines": {
+    "php": 258505,
+    "js": 27938
+   },
+   "counts": {
+    "high": 22,
+    "medium": 28,
+    "low": 93
+   },
+   "tokensWhole": 2608765,
+   "tokensSkill": 38301,
+   "tokensSkillHigh": 7502,
+   "findings": 143
+  },
+  {
+   "lang": "php",
+   "repo": "bagisto/bagisto",
+   "commit": "1152764c3e48007c884aa33720e93c041dd4083c",
+   "files": 2598,
+   "lines": 492493,
+   "bytes": 20591510,
+   "ms": 4994,
+   "langLines": {
+    "php": 490116,
+    "js": 2377
+   },
+   "counts": {
+    "high": 5,
+    "medium": 10,
+    "low": 61
+   },
+   "tokensWhole": 5147878,
+   "tokensSkill": 23968,
+   "tokensSkillHigh": 3584,
+   "findings": 76
+  },
+  {
+   "lang": "php",
+   "repo": "Dolibarr/dolibarr",
+   "commit": "4a14edff5d83b36188510df7f7678b5543000a69",
+   "files": 4632,
+   "lines": 1995926,
+   "bytes": 76771216,
+   "ms": 15428,
+   "langLines": {
+    "php": 1856283,
+    "js": 139643
+   },
+   "counts": {
+    "high": 607,
+    "medium": 76,
+    "low": 2371
+   },
+   "tokensWhole": 19192804,
+   "tokensSkill": 999238,
+   "tokensSkillHigh": 306208,
+   "findings": 3054
+  },
+  {
+   "lang": "php",
+   "repo": "invoiceninja/invoiceninja",
+   "commit": "40a67c46068791a36990b208e1f189a3cf83e392",
+   "files": 3543,
+   "lines": 797546,
+   "bytes": 34551940,
+   "ms": 27046,
+   "langLines": {
+    "php": 776250,
+    "js": 21296
+   },
+   "counts": {
+    "high": 75,
+    "medium": 90,
+    "low": 407
+   },
+   "tokensWhole": 8637985,
+   "tokensSkill": 144172,
+   "tokensSkillHigh": 26854,
+   "findings": 572
+  },
+  {
+   "lang": "php",
+   "repo": "laravel/framework",
+   "commit": "1b57d01aa866b042a75683bd9ef3517008c632fc",
+   "files": 1736,
+   "lines": 269918,
+   "bytes": 7763509,
+   "ms": 1834,
+   "langLines": {
+    "php": 269793,
+    "js": 125
+   },
+   "counts": {
+    "high": 5,
+    "medium": 0,
+    "low": 89
+   },
+   "tokensWhole": 1940877,
+   "tokensSkill": 26040,
+   "tokensSkillHigh": 3346,
+   "findings": 94
+  },
+  {
+   "lang": "php",
+   "repo": "monicahq/monica",
+   "commit": "98cafc12577b46cb8323379066ef8ea579f3cecf",
+   "files": 2728,
+   "lines": 255333,
+   "bytes": 9303876,
+   "ms": 3446,
+   "langLines": {
+    "py": 10102,
+    "php": 242107,
+    "js": 3124
+   },
+   "counts": {
+    "high": 81,
+    "medium": 10,
+    "low": 87
+   },
+   "tokensWhole": 2325969,
+   "tokensSkill": 52317,
+   "tokensSkillHigh": 24133,
+   "findings": 178
+  }
+ ]
+}

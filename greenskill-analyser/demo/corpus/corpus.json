@@ -1,0 +1,291 @@
+{
+ "description": "Corpus du banc d'essai GreenSkill : dépôts open source connus, épinglés sur un commit (clones superficiels, fichiers source seulement).",
+ "cloned": "2026-12-04",
+ "repos": [
+  {
+   "lang": "cs",
+   "repo": "abpframework/abp",
+   "commit": "7658b3b3b3a553636b0165225506354e869b33d1"
+  },
+  {
+   "lang": "cs",
+   "repo": "App-vNext/Polly",
+   "commit": "786dfd36d4c6f1d5d431f1e79a48f274b5b7f6e6"
+  },
+  {
+   "lang": "cs",
+   "repo": "bitwarden/server",
+   "commit": "72b095edc6e012c1d1ff8da1341430603ef7c57c"
+  },
+  {
+   "lang": "cs",
+   "repo": "ClosedXML/ClosedXML",
+   "commit": "057f5976c788d97e8eac86d1a528bd5411d9386e"
+  },
+  {
+   "lang": "cs",
+   "repo": "DapperLib/Dapper",
+   "commit": "b5e17f95e19ab8c10d0287bda1c3f16951c20a5f"
+  },
+  {
+   "lang": "cs",
+   "repo": "dotnet-architecture/eShopOnWeb",
+   "commit": "4da8212117e87d808d4bbc7da6286fd2147ce606"
+  },
+  {
+   "lang": "cs",
+   "repo": "dotnet/eShop",
+   "commit": "f75cb1d7f56b6a65dbe0eb578a3e8317a542d6bd"
+  },
+  {
+   "lang": "cs",
+   "repo": "duplicati/duplicati",
+   "commit": "24e6ebe2735950a6b2d5ba3b49dc11edc0187453"
+  },
+  {
+   "lang": "cs",
+   "repo": "grandnode/grandnode2",
+   "commit": "1920b1185609d5c1cb7db08fcd5c8df6619235f9"
+  },
+  {
+   "lang": "cs",
+   "repo": "HangfireIO/Hangfire",
+   "commit": "8f9f3fc47b66713a8fef8b4d682db93db8719375"
+  },
+  {
+   "lang": "cs",
+   "repo": "Jackett/Jackett",
+   "commit": "003161eb874e01c77ab79890212afe260c9a614a"
+  },
+  {
+   "lang": "cs",
+   "repo": "jellyfin/jellyfin",
+   "commit": "9514e36f7eb67aa0b357d1da3d802ea2808f985a"
+  },
+  {
+   "lang": "cs",
+   "repo": "JoshClose/CsvHelper",
+   "commit": "b4151b6dbafc90de35a3016ba96218ecc4e6f88c"
+  },
+  {
+   "lang": "cs",
+   "repo": "Kareadita/Kavita",
+   "commit": "1f54e77c40517dc4d4b189ea45eac96833d2fc7b"
+  },
+  {
+   "lang": "cs",
+   "repo": "MassTransit/MassTransit",
+   "commit": "d9f61f764c802785cc9a4be92547d8f5b63018d4"
+  },
+  {
+   "lang": "cs",
+   "repo": "nopSolutions/nopCommerce",
+   "commit": "59c20bedbe75e11b0091d88d6bd38205acf280fe"
+  },
+  {
+   "lang": "cs",
+   "repo": "OrchardCMS/OrchardCore",
+   "commit": "8fdaafbaf7d9355882ebb6c9b4cc8be7de1ab4d7"
+  },
+  {
+   "lang": "cs",
+   "repo": "PowerShell/PowerShell",
+   "commit": "a9cd0454d4d8e47d158b36b913dd3b73638ed01c"
+  },
+  {
+   "lang": "cs",
+   "repo": "ppy/osu",
+   "commit": "78282ec7ff692bc06498313a341cb7b300f349b6"
+  },
+  {
+   "lang": "cs",
+   "repo": "quartznet/quartznet",
+   "commit": "2d65f1a07e4bc305d0086f44cf85578fed3503f7"
+  },
+  {
+   "lang": "cs",
+   "repo": "restsharp/RestSharp",
+   "commit": "6da3160c6a201af4ae4189ef865ca063cb66aa68"
+  },
+  {
+   "lang": "cs",
+   "repo": "ShareX/ShareX",
+   "commit": "9a806cad31da045b8d474f406a2ddc20280a86df"
+  },
+  {
+   "lang": "cs",
+   "repo": "simplcommerce/SimplCommerce",
+   "commit": "3472ba02a6f2d9b6bdca7f7fb84957176aa799dc"
+  },
+  {
+   "lang": "cs",
+   "repo": "smartstore/Smartstore",
+   "commit": "3677bbdee48758f7b5a9b378520c77ad15fb2dd9"
+  },
+  {
+   "lang": "cs",
+   "repo": "Sonarr/Sonarr",
+   "commit": "03f822c78293981e6e1459fbce59d11476b2107f"
+  },
+  {
+   "lang": "cs",
+   "repo": "Squidex/squidex",
+   "commit": "7b840ccedcd0b68a0449fede362fe4230622a937"
+  },
+  {
+   "lang": "cs",
+   "repo": "umbraco/Umbraco-CMS",
+   "commit": "674423e46e069e5cd78095938c6e2364d24a131f"
+  },
+  {
+   "lang": "ts",
+   "repo": "excalidraw/excalidraw",
+   "commit": "6515c7d22aae3a65a3d2906e35896a0e7ad61672"
+  },
+  {
+   "lang": "ts",
+   "repo": "immich-app/immich",
+   "commit": "0bdedb2afa47aa7babed7e7b91b46050ed157d20"
+  },
+  {
+   "lang": "ts",
+   "repo": "medusajs/medusa",
+   "commit": "db8de990b6870aa0b3b1dec081cfe44fe9b6002b"
+  },
+  {
+   "lang": "ts",
+   "repo": "mrdoob/three.js",
+   "commit": "644b46b2c7e2d71dc2215a712560c9c6654e2e1d"
+  },
+  {
+   "lang": "ts",
+   "repo": "nestjs/nest",
+   "commit": "1d4240ead2bfd5535ed7b16c62303db80cc0eeaa"
+  },
+  {
+   "lang": "ts",
+   "repo": "outline/outline",
+   "commit": "33456d9631e71bdc5d8eaddf228a806a65a51311"
+  },
+  {
+   "lang": "ts",
+   "repo": "pmndrs/drei",
+   "commit": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823"
+  },
+  {
+   "lang": "ts",
+   "repo": "pmndrs/react-three-fiber",
+   "commit": "d23a8b4b6415ba8df3516a37d379c076c5343e28"
+  },
+  {
+   "lang": "ts",
+   "repo": "strapi/strapi",
+   "commit": "af5c2414d51f356f5af3b58757c9315b335ab65e"
+  },
+  {
+   "lang": "ts",
+   "repo": "twentyhq/twenty",
+   "commit": "f83e0c59856759efb692dfb59da39eec6aa2ede0"
+  },
+  {
+   "lang": "ts",
+   "repo": "typicode/json-server",
+   "commit": "89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea"
+  },
+  {
+   "lang": "py",
+   "repo": "apache/airflow",
+   "commit": "e317cdc9e4b9fcd4e684350f66bd0dfcdf27b9a5"
+  },
+  {
+   "lang": "py",
+   "repo": "django/django",
+   "commit": "5b0c26e7f6165433e212b27939e6e7940e0eb471"
+  },
+  {
+   "lang": "py",
+   "repo": "encode/httpx",
+   "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+  },
+  {
+   "lang": "py",
+   "repo": "frappe/erpnext",
+   "commit": "f0d4fdeb68ea213fbe8b627e795cf00fe622abad"
+  },
+  {
+   "lang": "py",
+   "repo": "pallets/flask",
+   "commit": "49943b5a94413a530761350f04e896f76e8d620e"
+  },
+  {
+   "lang": "py",
+   "repo": "psf/requests",
+   "commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a"
+  },
+  {
+   "lang": "py",
+   "repo": "saleor/saleor",
+   "commit": "da46ac5af72c1e3c46b9297ab0b5a485b600e866"
+  },
+  {
+   "lang": "java",
+   "repo": "apache/fineract",
+   "commit": "2f7c119e489d2bc865eff8a07cdccda4ebd0d1bd"
+  },
+  {
+   "lang": "java",
+   "repo": "apache/ofbiz-framework",
+   "commit": "b620f5beaebdde3f279c94a0aefd256a902fc57c"
+  },
+  {
+   "lang": "java",
+   "repo": "jhipster/jhipster-sample-app",
+   "commit": "6b000b5d23a36c45e01472471b84a44fa2464044"
+  },
+  {
+   "lang": "java",
+   "repo": "keycloak/keycloak",
+   "commit": "29a5f19e8804b77d938c5c4899bc15acfc67be2f"
+  },
+  {
+   "lang": "java",
+   "repo": "openmrs/openmrs-core",
+   "commit": "971fa87bb99162c2270b87087edb0dec67f1c0e9"
+  },
+  {
+   "lang": "java",
+   "repo": "spring-projects/spring-petclinic",
+   "commit": "1a87d2987d2cb7bd4247859db286b068cad1c40c"
+  },
+  {
+   "lang": "php",
+   "repo": "akaunting/akaunting",
+   "commit": "8f4f189031f4a951db21b317f6b66de501dcbaa0"
+  },
+  {
+   "lang": "php",
+   "repo": "bagisto/bagisto",
+   "commit": "1152764c3e48007c884aa33720e93c041dd4083c"
+  },
+  {
+   "lang": "php",
+   "repo": "Dolibarr/dolibarr",
+   "commit": "4a14edff5d83b36188510df7f7678b5543000a69"
+  },
+  {
+   "lang": "php",
+   "repo": "invoiceninja/invoiceninja",
+   "commit": "40a67c46068791a36990b208e1f189a3cf83e392"
+  },
+  {
+   "lang": "php",
+   "repo": "laravel/framework",
+   "commit": "1b57d01aa866b042a75683bd9ef3517008c632fc"
+  },
+  {
+   "lang": "php",
+   "repo": "monicahq/monica",
+   "commit": "98cafc12577b46cb8323379066ef8ea579f3cecf"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+[
+ {
+  "key": "smartstore/Smartstore/src/Smartstore/ComponentModel/SerializationUtils.cs:152:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Accumule sur toutes les propriétés d'un objet; incertain: aucun appelant dans le dépôt"
+ },
+ {
+  "key": "Jackett/Jackett/src/Jackett.Common/Indexers/Definitions/DivxTotal.cs:326:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Quelques tags entre crochets par titre: une poignée de concaténations"
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore/OrchardCore.SourceGenerators/ArgumentsProviderGenerator.cs:108:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Indentation par niveau d'imbrication de types: quelques tours au plus"
+ },
+ {
+  "key": "grandnode/grandnode2/src/Core/Grand.Infrastructure/TypeConverters/Converter/GenericDictionaryTypeConverter.cs:97:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Petits dictionnaires (ordre de tri, consentement cookies): peu d'entrées; incertain"
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.AspNetCore.Mvc.UI.Bundling/Volo/Abp/AspNetCore/Mvc/UI/Bundling/AbpAspNetCoreMvcUiBundlingModule.cs:118:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Accumule le contenu complet de chaque fichier JS du bundle global"
+ },
+ {
+  "key": "PowerShell/PowerShell/src/System.Management.Automation/engine/ParameterSetInfo.cs:304:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Une itération par rang de tableau: un ou deux tours"
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/MediaCover/MediaCoverService.cs:102:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Url réinitialisée à chaque tour, un seul ajout: la chaîne ne grandit pas"
+ },
+ {
+  "key": "grandnode/grandnode2/src/Web/Grand.Web/Controllers/ActionCartController.cs:754:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Liste d'avertissements de panier: une poignée de concaténations"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Orders/OrderProcessingService.cs:2701:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Erreurs de remboursement: une poignée de messages"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/ExportImport/ExportManager.cs:332:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Fabricants d'un seul produit: une poignée, chaîne repartie de zéro par produit"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Orders/OrderProcessingService.cs:2545:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Erreurs de remboursement: une poignée de messages"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Orders/OrderProcessingService.cs:2888:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Erreurs de remboursement partiel: une poignée de messages"
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/ExportImport/ExportManager.cs:335:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Fabricants d'un seul produit: une poignée, chaîne repartie de zéro par produit"
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.BlobStoring.Minio/Volo/Abp/BlobStoring/Minio/MinioBlobNamingNormalizer.cs:48:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Complète jusqu'à 3 caractères: au plus deux tours"
+ },
+ {
+  "key": "PowerShell/PowerShell/src/Microsoft.WSMan.Management/WSManInstance.cs:465:cs-str-concat-loop",
+  "id": "cs-str-concat-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Paires de sélecteurs saisies par l'utilisateur: une poignée"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Backend/DrimeCloud/DrimeBackend.cs:1258:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Upload multipart: une URL signée par partie, envoi inévitable; signatures déjà groupées"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Domain.Apps.Entities/Apps/Templates/TemplatesClient.cs:105:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Repli sur les dépôts configurés jusqu'au premier succès"
+ },
+ {
+  "key": "simplcommerce/SimplCommerce/src/Modules/SimplCommerce.Module.Notifications/Services/SignalRRealTimeNotifier.cs:53:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Push SignalR, pas HTTP; un message par connexion est inévitable"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Domain.Apps.Entities/Apps/Templates/TemplatesClient.cs:58:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Dépôts de templates configurés: une poignée d'URL distinctes, pas de lot"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Backend/DrimeCloud/DrimeBackend.cs:526:cs-http-loop",
+  "id": "cs-http-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Création par segment de chemin: quelques niveaux, séquentiel (parentId requis)"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/Text/EFTextIndex.cs:291:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "SaveChanges par objet géo sur lots de 1000; incertain: choix délibéré de validation"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/EFContentRepository_SnapshotStore.cs:358:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Un SaveChanges par schéma (DbContext et table distincts), déjà groupé par table"
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Cms.Persistence.Sqlite/Services/SqliteSyntaxProvider.cs:464:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "SQLite embarqué, introspection de schéma ponctuelle: coût négligeable; incertain"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Products/Hooks/ProductMediaFileHook.cs:45:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Déjà groupé par lots de 100 produits"
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Server/ManualMigrations/v0.9.2/ManualMigrateNormalizePaths.cs:153:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Migration ponctuelle, quelques racines UNC, mises à jour ensemblistes"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Content/Media/Album/AlbumRegistry.cs:97:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Seulement les albums absents (premier démarrage), une poignée d'albums système"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/EFContentRepository_SnapshotStore.cs:148:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Un DELETE par table dynamique: inévitable, pas de lot entre tables"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Products/Hooks/ProductBundleItemHook.cs:45:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Deux requêtes par article parent de panier; un seul DELETE ensembliste suffirait"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/CommandLine/DatabaseTool/Commands/Downgrade.cs:309:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Outil CLI ponctuel, quelques étapes de downgrade, SQLite local"
+ },
+ {
+  "key": "quartznet/quartznet/src/Quartz/Impl/AdoJobStore/StdAdoDelegate.Jobs.cs:227:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Déjà groupé: une requête IN par tranche de clés"
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/EFContentRepository_SnapshotStore.cs:145:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Un DELETE par table dynamique: inévitable, pas de lot entre tables"
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/Datastore/Migration/102_add_language_to_episodeFiles_history_and_blacklist.cs:113:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Migration ponctuelle, un UPDATE ensembliste par langue (déjà groupé)"
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Services/StatisticService.cs:408:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Pas de boucle: projection LINQ traduite en une seule requête SQL"
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Main/Database/Local/LocalRepairDatabase.cs:1501:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "SQLite embarqué, commandes préparées, réparation rare, hash calculé en C#; incertain"
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Products/Import/ProductImporter.cs:1037:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "FindById par ligne d'import; charger le lot en une requête"
+ }
+]

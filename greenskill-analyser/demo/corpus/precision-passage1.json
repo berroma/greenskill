@@ -1,0 +1,842 @@
+[
+ {
+  "key": "MassTransit/MassTransit/src/MassTransit.Newtonsoft/Serialization/NewtonsoftRawJsonMessageBody.cs:53:cs-export-in-memory",
+  "id": "cs-export-in-memory",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Contrat GetBytes impose un byte[] ; résultat mis en cache, pas un export."
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.Cli.Core/Volo/Abp/Cli/ProjectModification/ThemePackageAdder.cs:24:cs-file-loop",
+  "id": "cs-file-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "File.Exists par package.json, vérification inévitable ; commande CLI ponctuelle."
+ },
+ {
+  "key": "abpframework/abp/modules/identity/src/Volo.Abp.Identity.Blazor.MudBlazor/Pages/Identity/UserManagement.razor.cs:157:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "First() sur un groupe : O(1), aucune recherche linéaire."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Cms.Api.Management/Factories/AuditLogPresentationFactory.cs:46:cs-sync-over-async",
+  "id": "cs-sync-over-async",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Blocage par élément sur requête API ; cache, mais accès base si absent."
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.AspNetCore.Mvc.UI.Bootstrap/TagHelpers/Form/SelectItems.cs:31:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Remontée de quelques conteneurs, un filtre par niveau ; propriétés peu nombreuses."
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/Pam/Repositories/AccessAuditEventRepository.cs:211:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Projection EF traduite en SQL, pas de boucle en mémoire."
+ },
+ {
+  "key": "jellyfin/jellyfin/Jellyfin.Server/Filters/SecurityRequirementsOperationFilter.cs:39:cs-reflection-loop",
+  "id": "cs-reflection-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Réflexion évaluée une fois (source du foreach) ; génération OpenAPI."
+ },
+ {
+  "key": "ppy/osu/osu.Game/Screens/Edit/LegacyEditorBeatmapPatcher.cs:86:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Pauses d'une beatmap : quelques dizaines au plus, coût négligeable."
+ },
+ {
+  "key": "PowerShell/PowerShell/src/System.Management.Automation/engine/CoreAdapter.cs:3244:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Liste des surcharges d'un même nom : quelques éléments."
+ },
+ {
+  "key": "duplicati/duplicati/proprietary/Office365/SourceItems/UserTypeSourceEntry.cs:245:cs-export-in-memory",
+  "id": "cs-export-in-memory",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Taille exigée d'avance et flux rejouable ; petit JSON de membres."
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Services/AuthKeyService.cs:21:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Aucune boucle : une seule requête ExecuteUpdate par appel."
+ },
+ {
+  "key": "quartznet/quartznet/src/Quartz/Impl/AdoJobStore/StdAdoConstants.cs:109:cs-sql-concat",
+  "id": "cs-sql-concat",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Identifiants constants (table, colonnes) interpolés ; valeurs paramétrées."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/SourceProvider/DiskImage/RestoreProvider.cs:1338:cs-disposable",
+  "id": "cs-disposable",
+  "lang": "cs",
+  "label": "FP",
+  "note": "MemoryStream retourné à l'appelant (propriété transférée), sans ressource native."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore/OrchardCore.ContentManagement.GraphQL/Queries/Types/TypedContentTypeBuilder.cs:117:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Quelques arguments GraphQL (where, orderBy...) ; construction du schéma."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Main/Database/Local/LocalRestoreDatabase.cs:774:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Agrégat par version essayée, sortie au premier succès : pas un N+1."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Main/Operation/Backup/OtherFileSystems.cs:64:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Points de montage x sources : petits ensembles, test de préfixe non indexable."
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Server/ManualMigrations/v0.9.2/ManualMigrationNullOutIHasCoverFields.cs:47:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Appels successifs distincts, pas de boucle ; migration ponctuelle."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Catalog/CopyProductService.cs:267:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "FirstOrDefault() sans prédicat : premier élément, pas de recherche."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Catalog/SpecificationAttributeService.cs:446:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Contains traduit en SQL IN, pas de boucle en mémoire."
+ },
+ {
+  "key": "grandnode/grandnode2/src/Business/Grand.Business.Customers/Queries/Handlers/GetCustomerQueryHandler.cs:69:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Filtre IQueryable traduit en requête base, pas de boucle."
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Server/Controllers/LibraryController.cs:563:cs-repo-loop",
+  "id": "cs-repo-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Dépôt appelé une fois (source du foreach) ; Update marque seulement l'entité."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Core/Infrastructure/NopEngine.cs:45:cs-reflection-loop",
+  "id": "cs-reflection-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Démarrage unique ; une instance par tâche, travail inévitable."
+ },
+ {
+  "key": "abpframework/abp/modules/identityserver/src/Volo.Abp.IdentityServer.EntityFrameworkCore/Volo/Abp/IdentityServer/Clients/ClientRepository.cs:68:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Requête unique (source du foreach) ; Remove ne fait que marquer."
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Pricing/Domain/PriceCalculationContext.cs:187:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Filtre les valeurs propres à chaque attribut : chaque élément vu une fois."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Data/Mapping/NameCompatibilityManager.cs:39:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Liste de quelques types de compatibilité, exécutée une fois au démarrage."
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Categories/Services/CategoryService.cs:140:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Contains dans requête EF traduit en SQL IN, hors boucle."
+ },
+ {
+  "key": "DapperLib/Dapper/Dapper/SqlMapper.cs:2752:cs-reflection-loop",
+  "id": "cs-reflection-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Génération IL une fois par type, puis mise en cache."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Core/Services/NotificationService.cs:442:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "PropertyCollection est une KeyedCollection : Contains par clé en O(1)."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore.Modules/OrchardCore.Media/Controllers/MediaProfilesController.cs:349:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Profils média peu nombreux, action admin ponctuelle ; coût négligeable."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/SecretProvider/AWSSecretProvider.cs:247:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "First() sur un groupe : O(1), aucune recherche."
+ },
+ {
+  "key": "JoshClose/CsvHelper/src/CsvHelper.Generators/RecordParser.cs:1067:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Source du foreach évaluée une fois ; générateur de code à la compilation."
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Services/Scanner/ScannerService.cs:400:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "First() sur un groupe : O(1) ; Any parcourt le groupe seul."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore.Modules/OrchardCore.Taxonomies/Indexing/TaxonomyIndexProvider.cs:54:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Filtre les champs propres à chaque partie : chaque élément vu une fois."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/AutoUpdater/HostEnvironment.cs:290:cs-file-loop",
+  "id": "cs-file-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Fichier lu une seule fois (source du foreach), pas à chaque tour."
+ },
+ {
+  "key": "ppy/osu/osu.Game/Screens/Ranking/ResultsScreen.cs:458:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Where en tête de foreach, évalué une fois ; pas de recherche imbriquée."
+ },
+ {
+  "key": "grandnode/grandnode2/src/Web/Grand.Web/Features/Handlers/Products/GetProductDetailsAttributeChangeHandler.cs:200:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Exclusion d'un seul id, rien à indexer ; peu d'attributs par produit."
+ },
+ {
+  "key": "duplicati/duplicati/Duplicati/Library/Snapshots/MacOS/MacOSPhotosLibrary.cs:289:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Caractères interdits : tableau minuscule (2 sur macOS)."
+ },
+ {
+  "key": "jellyfin/jellyfin/Jellyfin.Server.Implementations/Trickplay/TrickplayManager.cs:736:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Aucune boucle : une seule suppression par appel."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Cms.Api.Delivery/Services/DeliveryApiContentQueryProvider.cs:112:cs-sync-over-async",
+  "id": "cs-sync-over-async",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Blocage synchrone sur requête API Delivery (accès membre, recherche)."
+ },
+ {
+  "key": "Sonarr/Sonarr/src/Sonarr.Api.V5/Profiles/Release/ReleaseProfileController.cs:43:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Where en tête de foreach ; quelques indexeurs, validation admin."
+ },
+ {
+  "key": "ppy/osu/osu.Game/Rulesets/Difficulty/DifficultyCalculator.cs:236:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Ensembles de mods minuscules (quelques éléments)."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Infrastructure/Telemetry/Providers/PropertyEditorTelemetryProvider.cs:38:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Comptage propre à chaque type de contenu ; télémétrie rare."
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.MudBlazorUI/Components/ObjectExtending/MudLookupExtensionProperty.razor.cs:90:cs-reflection-loop",
+  "id": "cs-reflection-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "PropertyInfo est un objet ABP ; System.Text.Json met les métadonnées en cache."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Presentation/Nop.Web.Framework/Infrastructure/Extensions/ApplicationPartManagerExtensions.cs:307:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Source du foreach évaluée une fois, au démarrage."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Catalog/TierPriceExtensions.cs:67:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Filtre propre à chaque groupe ; prix dégressifs peu nombreux par produit."
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Catalog/Products/Extensions/ProductUrlHelperExtensions.cs:101:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Where en tête de foreach, évalué une fois."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Plugins/PluginsInfo.cs:210:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Versions supportées d'un plugin : un à trois éléments."
+ },
+ {
+  "key": "bitwarden/server/src/Infrastructure.EntityFramework/AdminConsole/Repositories/OrganizationRepository.cs:268:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Suppressions successives de tables distinctes, aucune boucle."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Data/DataProviders/PostgreSqlDataProvider.cs:232:cs-sql-concat",
+  "id": "cs-sql-concat",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Nom de séquence (identifiant), pas une valeur utilisateur."
+ },
+ {
+  "key": "Kareadita/Kavita/Kavita.Database/Repositories/ReadingListRepository.cs:449:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Requête par lot de 50 avec SQL IN : déjà le correctif."
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/Tv/RefreshEpisodeService.cs:195:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Count() sur un IGrouping : O(1)."
+ },
+ {
+  "key": "dotnet/eShop/src/Catalog.API/Apis/CatalogApi.cs:183:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "IQueryable EF : Contains traduit en SQL IN, pas de boucle."
+ },
+ {
+  "key": "jellyfin/jellyfin/Emby.Server.Implementations/Library/Validators/ArtistsValidator.cs:86:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "existingArtistIds est un HashSet (ToHashSet) : Contains en O(1)."
+ },
+ {
+  "key": "nopSolutions/nopCommerce/src/Libraries/Nop.Services/Installation/InstallSampleData.cs:1756:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Données d'exemple installées une fois, quelques éléments."
+ },
+ {
+  "key": "Sonarr/Sonarr/src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:114:cs-sync-over-async",
+  "id": "cs-sync-over-async",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Commande d'arrière-plan sur thread dédié, sans contexte de synchro."
+ },
+ {
+  "key": "Squidex/squidex/backend/src/Squidex.Data.EntityFramework/Domain/Apps/Entities/Contents/Text/EFTextIndex.cs:334:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Requêtes SQL par entrée (N+1) dans la boucle ; diagnostic HashSet erroné."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore/OrchardCore/Shell/Builders/Extensions/ServiceProviderExtensions.cs:39:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Count() sur un IGrouping : O(1)."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.PublishedCache.HybridCache/Services/DocumentCacheService.cs:698:cs-sync-over-async",
+  "id": "cs-sync-over-async",
+  "lang": "cs",
+  "label": "TP",
+  "note": "Attente réelle du cache distribué ; méthode synchrone, TODO V20 connu."
+ },
+ {
+  "key": "smartstore/Smartstore/src/Smartstore.Core/Platform/Messaging/Tasks/QueuedMessagesSendTask.cs:47:cs-sql-loop",
+  "id": "cs-sql-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Suppression avant le while, exécutée une fois."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore/OrchardCore.Localization.Extraction/DataAnnotationsLocalizationExtractor.cs:99:cs-linq-loop",
+  "id": "cs-linq-loop",
+  "lang": "cs",
+  "label": "FP",
+  "note": "Remontée de quelques symboles parents ; outil d'extraction, attributs peu nombreux."
+ },
+ {
+  "key": "twentyhq/twenty/packages/twenty-server/src/modules/messaging/common/services/message-channel-sync-status.service.ts:485:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "TP",
+  "note": "Trois findOne puis une écriture par canal : N+1 réel, regroupable avec In()."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/ai/js/ai_assistant.js:1195:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Extraction PDF page par page via pdf.js local ; ordre et pauses voulus."
+ },
+ {
+  "key": "medusajs/medusa/packages/plugins/loyalty/src/admin/routes/gift-cards/gift-card-products/[id]/media/components/product-media-gallery/product-media-gallery.tsx:163:r3f-frameloop",
+  "id": "r3f-frameloop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Canvas est un composant local, pas le Canvas de react-three-fiber."
+ },
+ {
+  "key": "keycloak/keycloak/js/apps/admin-ui/src/user/UserGroups.tsx:85:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "indexOf sur une chaîne (chemin de groupe), pas sur une collection."
+ },
+ {
+  "key": "mrdoob/three.js/src/renderers/webgl-fallback/nodes/GLSLNodeBuilder.js:1797:js-str-concat-loop",
+  "id": "js-str-concat-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Shader construit une fois par compilation, peu de nœuds ; ropes JS."
+ },
+ {
+  "key": "strapi/strapi/packages/core/database/src/schema/builder.ts:378:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "DDL de migration dans une transaction : séquentiel imposé sur une connexion."
+ },
+ {
+  "key": "twentyhq/twenty/packages/twenty-server/src/engine/core-modules/file/file-upload/guards/create-file-upload-permission.guard.ts:53:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Liste constante de 4 drapeaux au plus, sortie dès le premier vrai."
+ },
+ {
+  "key": "mrdoob/three.js/src/renderers/webgl-fallback/nodes/GLSLNodeBuilder.js:1809:js-str-concat-loop",
+  "id": "js-str-concat-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Exécuté seulement pour le nœud principal, une fois par étage de shader."
+ },
+ {
+  "key": "twentyhq/twenty/packages/twenty-server/src/modules/workflow/workflow-builder/workflow-version-step/utils/insert-step.ts:157:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "filter exécuté pour la seule étape parente, comparaison à un scalaire."
+ },
+ {
+  "key": "abpframework/abp/framework/src/Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared/wwwroot/libs/abp/aspnetcore-mvc-ui-theme-shared/authentication-state/authentication-state-listener.js:5:js-listener-leak",
+  "id": "js-listener-leak",
+  "lang": "js",
+  "label": "FP",
+  "note": "Écouteur 'load' unique sur window, voulu pour toute la vie de la page."
+ },
+ {
+  "key": "medusajs/medusa/packages/core/core-flows/src/order/steps/cancel-orders.ts:41:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Le seul appelant passe un unique orderId : la boucle tourne une fois."
+ },
+ {
+  "key": "OrchardCMS/OrchardCore/src/OrchardCore.Modules/OrchardCore.Contents/wwwroot/Scripts/content-type-picker/content-type-picker.js:1:js-observer-leak",
+  "id": "js-observer-leak",
+  "lang": "js",
+  "label": "FP",
+  "note": "Bundle généré (Parcel) ; observer global unique voulu pour toute la page."
+ },
+ {
+  "key": "medusajs/medusa/packages/core/utils/src/event-bus/message-aggregator.ts:130:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Ordre de tri fourni par le développeur, trois valeurs dans l'usage réel."
+ },
+ {
+  "key": "excalidraw/excalidraw/packages/excalidraw/actions/actionBoundText.tsx:402:js-spread-accumulate",
+  "id": "js-spread-accumulate",
+  "lang": "js",
+  "label": "FP",
+  "note": "Copie d'un petit objet de liaison, pas un accumulateur qui grossit."
+ },
+ {
+  "key": "twentyhq/twenty/packages/twenty-server/src/engine/core-modules/application/application-install/application-install.service.ts:425:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Capacités limitées à deux valeurs (microphone, camera) ; un seul filter."
+ },
+ {
+  "key": "invoiceninja/invoiceninja/public/js/clients/payments/stripe-bancontact.js:39:js-listener-leak",
+  "id": "js-listener-leak",
+  "lang": "js",
+  "label": "FP",
+  "note": "Fichier compilé ; un écouteur de clic par chargement de page, sans accumulation."
+ },
+ {
+  "key": "medusajs/medusa/packages/core/core-flows/src/product/workflows/create-product-variants.ts:94:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Doublons parmi les items d'inventaire d'une variante : liste minuscule ; incertain."
+ },
+ {
+  "key": "strapi/strapi/packages/core/core/src/services/document-service/components.ts:97:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Séquentiel voulu et documenté en transaction ; boucle sur les attributs du schéma."
+ },
+ {
+  "key": "twentyhq/twenty/packages/twenty-apps/public/last-contact/src/utils/person-last-contact-aggregation.ts:213:js-await-loop",
+  "id": "js-await-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Pagination par curseur : chaque page dépend de la précédente."
+ },
+ {
+  "key": "umbraco/Umbraco-CMS/src/Umbraco.Web.UI.Client/mocks/db/utils/entity/entity-item.manager.ts:13:js-lookup-loop",
+  "id": "js-lookup-loop",
+  "lang": "js",
+  "label": "FP",
+  "note": "Code de mock (fausse base de données de développement et de tests)."
+ },
+ {
+  "key": "django/django/django/contrib/sitemaps/__init__.py:156:py-lookup-loop",
+  "id": "py-lookup-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Test fait une fois par item, dominé par la boucle sur la même liste."
+ },
+ {
+  "key": "apache/airflow/airflow-core/src/airflow/dag_processing/collection.py:1335:py-net-loop",
+  "id": "py-net-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "session.delete marque seulement l'objet : ni HTTP ni requête par tour."
+ },
+ {
+  "key": "apache/airflow/dev/breeze/src/airflow_breeze/utils/parallel.py:448:py-sleep-poll",
+  "id": "py-sleep-poll",
+  "lang": "py",
+  "label": "FP",
+  "note": "Outil de dev ; vérifie l'état local toutes les 0,2 s, coût négligeable."
+ },
+ {
+  "key": "frappe/erpnext/erpnext/accounts/general_ledger.py:740:py-deepcopy-loop",
+  "id": "py-deepcopy-loop",
+  "lang": "py",
+  "label": "TP",
+  "note": "deepcopy de dicts plats à chaque écriture GL ; une copie superficielle suffirait."
+ },
+ {
+  "key": "monicahq/monica/.specify/extensions/companion/scripts/check_plan.py:361:py-regex-loop",
+  "id": "py-regex-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Le module re met les motifs en cache ; script de dev, petit fichier."
+ },
+ {
+  "key": "apache/airflow/providers/google/src/airflow/providers/google/cloud/hooks/vertex_ai/agent_engine.py:557:py-sleep-poll",
+  "id": "py-sleep-poll",
+  "lang": "py",
+  "label": "FP",
+  "note": "Attente d'une opération distante longue, seul mécanisme de l'API, toutes les 30 s."
+ },
+ {
+  "key": "django/django/django/core/management/commands/shell.py:198:py-lookup-loop",
+  "id": "py-lookup-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Test « in » sur une chaîne (chemin d'import), pas sur une liste."
+ },
+ {
+  "key": "saleor/saleor/saleor/webhook/observability/obfuscation.py:136:py-lookup-loop",
+  "id": "py-lookup-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "type_map est un dict : recherche en O(1)."
+ },
+ {
+  "key": "django/django/django/core/management/commands/inspectdb.py:245:py-str-concat-loop",
+  "id": "py-str-concat-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Courte chaîne remise à zéro à chaque champ, pas de croissance quadratique."
+ },
+ {
+  "key": "apache/airflow/providers/google/src/airflow/providers/google/cloud/triggers/cloud_composer.py:89:py-sleep-poll",
+  "id": "py-sleep-poll",
+  "lang": "py",
+  "label": "FP",
+  "note": "Trigger asynchrone différé : c'est justement le mécanisme d'attente économe prévu."
+ },
+ {
+  "key": "apache/airflow/task-sdk/src/airflow/sdk/serde/__init__.py:516:py-regex-loop",
+  "id": "py-regex-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Chaque motif compilé une seule fois, résultat mis en cache (functools.cache)."
+ },
+ {
+  "key": "apache/airflow/providers/huggingface/src/airflow/providers/huggingface/operators/datasets.py:219:py-open-loop",
+  "id": "py-open-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Fichier différent à chaque split : ouverture nécessaire, pas répétée."
+ },
+ {
+  "key": "apache/airflow/providers/weaviate/src/airflow/providers/weaviate/hooks/weaviate.py:957:py-pandas-loop",
+  "id": "py-pandas-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "pd.concat appelé une seule fois sur la liste, hors boucle."
+ },
+ {
+  "key": "frappe/erpnext/erpnext/accounts/doctype/journal_entry/journal_entry.py:727:py-lookup-loop",
+  "id": "py-lookup-loop",
+  "lang": "py",
+  "label": "FP",
+  "note": "Liste des devises étrangères distinctes : quelques éléments au plus."
+ },
+ {
+  "key": "apache/airflow/providers/google/src/airflow/providers/google/cloud/hooks/functions.py:235:py-sleep-poll",
+  "id": "py-sleep-poll",
+  "lang": "py",
+  "label": "FP",
+  "note": "Polling d'une opération distante, seul mécanisme de l'API (1 s) ; incertain."
+ },
+ {
+  "key": "keycloak/keycloak/services/src/main/java/org/keycloak/theme/TemplatingUtil.java:50:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "Balayage d'une chaîne avec une position qui avance : linéaire au total."
+ },
+ {
+  "key": "apache/ofbiz-framework/framework/entity/src/main/java/org/apache/ofbiz/entity/jdbc/DatabaseUtil.java:3085:java-net-db-loop",
+  "id": "java-net-db-loop",
+  "lang": "java",
+  "label": "TP",
+  "note": "Un ALTER TABLE par colonne texte, regroupable en un seul ALTER par table."
+ },
+ {
+  "key": "keycloak/keycloak/services/src/main/java/org/keycloak/services/clientpolicy/executor/SecureClientNodeExecutor.java:140:java-pattern-loop",
+  "id": "java-pattern-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "Motifs déjà précompilés (Pattern) ; seul matcher() est appelé."
+ },
+ {
+  "key": "apache/ofbiz-framework/applications/order/src/main/java/org/apache/ofbiz/order/order/OrderReadHelper.java:2247:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "Liste des retours distincts d'une seule commande : très courte."
+ },
+ {
+  "key": "apache/ofbiz-framework/framework/webtools/src/main/java/org/apache/ofbiz/webtools/labelmanager/LabelReferences.java:226:java-pattern-loop",
+  "id": "java-pattern-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "split(\",\") sur un seul caractère : chemin rapide Java, aucune regex compilée."
+ },
+ {
+  "key": "keycloak/keycloak/model/jpa/src/main/java/org/keycloak/connections/jpa/updater/liquibase/custom/JpaUpdate26_8_0_DomainIdpRoutingMigration.java:201:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "existingDomainNames est un HashSet : contains en O(1)."
+ },
+ {
+  "key": "apache/ofbiz-framework/applications/accounting/src/main/java/org/apache/ofbiz/accounting/payment/PaymentGatewayServices.java:2787:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "TP",
+  "note": "contains sur LinkedList de toutes les commandes à relancer : O(n²) réel."
+ },
+ {
+  "key": "apache/ofbiz-framework/applications/party/src/main/java/org/apache/ofbiz/party/communication/CommunicationEventServices.java:1251:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "indexOf sur une chaîne de type MIME, pas sur une collection."
+ },
+ {
+  "key": "apache/ofbiz-framework/applications/party/src/main/java/org/apache/ofbiz/party/contact/ContactMechWorker.java:1071:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "Opérations sur une courte chaîne d'adresse : coût négligeable."
+ },
+ {
+  "key": "apache/ofbiz-framework/framework/base/src/main/java/org/apache/ofbiz/base/util/UtilJavaParse.java:223:java-lookup-loop",
+  "id": "java-lookup-loop",
+  "lang": "java",
+  "label": "FP",
+  "note": "entityMethodNames est un HashSet : contains en O(1)."
+ },
+ {
+  "key": "invoiceninja/invoiceninja/app/Services/Pdf/PdfBuilder.php:2058:php-count-in-for",
+  "id": "php-count-in-for",
+  "lang": "php",
+  "label": "FP",
+  "note": "count() est O(1) en PHP ; tableau constant de 4 éléments."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/asset/admin/setup.php:417:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Petits ensembles : modèles de documents actifs et quelques fichiers de modèles."
+ },
+ {
+  "key": "laravel/framework/src/Illuminate/Cache/MemoizedStore.php:88:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "array_key_exists est une recherche par clé de hachage, O(1)."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/webhook/target_list.php:652:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "TP",
+  "note": "in_array sur la sélection à chaque ligne, jusqu'à la taille de page ; array_flip."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/mrp/mo_list.php:756:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Tableau littéral constant d'un seul élément."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/comm/action/card.php:661:php-db-loop",
+  "id": "php-db-loop",
+  "lang": "php",
+  "label": "TP",
+  "note": "Une requête SQL par ressource liée, regroupable avec IN ; souvent peu ; incertain."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/product/stock/productlot_list.php:575:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Tableau littéral constant d'un seul élément."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/includes/tecnickcom/tcpdf/include/tcpdf_fonts.php:1874:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "array_key_exists par clé de hachage ; bibliothèque tierce embarquée (TCPDF)."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/user/perms.php:855:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Ligne gardée, une seule permission concernée ; le cas coûteux est ligne 759."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/opensurvey/results.php:1029:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Tableau littéral constant de deux éléments."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/barcode/codeinit.php:94:php-io-loop",
+  "id": "php-io-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "new $file() n'est pas une E/S ; la boucle s'arrête au module trouvé."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/core/lib/functions.lib.php:9987:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Tableau littéral constant de six opérateurs."
+ },
+ {
+  "key": "laravel/framework/src/Illuminate/Routing/ImplicitRouteBinding.php:50:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "array_key_exists est une recherche par clé de hachage, O(1)."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/compta/prelevement/list.php:577:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "TP",
+  "note": "in_array sur la sélection à chaque ligne, jusqu'à la taille de page ; array_flip."
+ },
+ {
+  "key": "Dolibarr/dolibarr/htdocs/product/stock/stocktransfer/stocktransfer_list.php:517:php-in-array-loop",
+  "id": "php-in-array-loop",
+  "lang": "php",
+  "label": "FP",
+  "note": "Tableau littéral constant de trois éléments."
+ }
+]

@@ -1,0 +1,50 @@
+diff --git a/src/service.ts b/src/service.ts
+index ad06bfa..39dcb69 100644
+--- a/src/service.ts
++++ b/src/service.ts
+@@ -46,6 +46,36 @@ function embed(db: Low<Data>, name: string, item: Item, related: string): Item {
+   return { ...item, [related]: relatedItems }
+ }
+ 
++// Same result as `items.map((item) => embed(db, name, item, related))`, but the related
++// collection is indexed once (O(n + m)) instead of being scanned for every item (O(n × m)).
++function embedAll(db: Low<Data>, name: string, items: Item[], related: string): Item[] {
++  if (items.length === 0) return []
++  if (inflection.singularize(related) === related) {
++    const relatedData = db.data[inflection.pluralize(related)] as Item[]
++    if (!relatedData) return [...items]
++    const foreignKey = `${related}Id`
++    const byId = new Map<unknown, Item>()
++    for (const relatedItem of relatedData) {
++      // keep the first match, like Array.prototype.find
++      if (!byId.has(relatedItem['id'])) byId.set(relatedItem['id'], relatedItem)
++    }
++    return items.map((item) => ({ ...item, [related]: byId.get(item[foreignKey]) }))
++  }
++  const relatedData: Item[] = db.data[related] as Item[]
++  if (!relatedData) return [...items]
++
++  const foreignKey = `${inflection.singularize(name)}Id`
++  const byForeignKey = new Map<unknown, Item[]>()
++  for (const relatedItem of relatedData) {
++    const key = relatedItem[foreignKey]
++    const group = byForeignKey.get(key)
++    if (group) group.push(relatedItem)
++    else byForeignKey.set(key, [relatedItem])
++  }
++  // a fresh array per item, like Array.prototype.filter
++  return items.map((item) => ({ ...item, [related]: byForeignKey.get(item['id'])?.slice() ?? [] }))
++}
++
+ function nullifyForeignKey(db: Low<Data>, name: string, id: string) {
+   const foreignKey = `${inflection.singularize(name)}Id`
+ 
+@@ -127,7 +157,7 @@ export class Service {
+ 
+     // Include
+     ensureArray(opts.embed).forEach((related) => {
+-      results = results.map((item) => embed(this.#db, name, item, related))
++      results = embedAll(this.#db, name, results, related)
+     })
+ 
+     results = results.filter((item) => matchesWhere(item as JsonObject, opts.where))
